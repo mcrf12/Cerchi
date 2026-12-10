@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Árvore genealógica da família Cerchi, com fichas, documentos e linhas de pesquisa.">
+  <meta name="theme-color" content="#f8f4ec">
+  <title>Família Cerchi · Arquivo de família</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="dados.js"></script>
+  <script defer src="acervo.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="pular" href="#arvore">Ir para a árvore</a>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a class="brand" href="#">Família Cerchi</a>
+      <nav aria-label="Navegação principal">
+        <a href="#arvore">Árvore</a>
+        <a href="#acervo">Acervo</a>
+        <a href="#pesquisa">Em pesquisa</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">Toscana · Minas Gerais</p>
+        <h1>O caminho da<br>família Cerchi</h1>
+        <p class="intro">De Aída Cerchi Ribeiro às gerações que vieram antes dela, seguindo nomes e histórias nos livros de paróquias, registros civis e listas de imigração.</p>
+        <div class="actions">
+          <a class="button primary" href="#arvore">Explorar a árvore</a>
+          <a class="button secondary" href="#acervo">Consultar as fontes</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <button class="cover" type="button" data-fonte="S199">
+          <img src="assets/documentos/S199-capa.webp" width="1100" height="665"
+            alt="Página manuscrita do livro de casamentos de Porta San Marco, de 1822">
+          <span class="cover-label">Ver documento</span>
+        </button>
+        <figcaption><strong>Candeglia, 1822</strong><span>Casamento de Pietro Cerchi e Sara Trinci</span></figcaption>
+      </figure>
+    </section>
+    <section id="arvore" class="section tree-section">
+      <div class="container">
+        <div class="section-heading">
+          <div><h2>Árvore da família</h2>
+          <p>Os antepassados ficam acima. Selecione um nome para ver sua história e os documentos.</p></div>
+          <div class="switch" role="group" aria-label="Visualização da árvore">
+            <button id="modo-arvore" type="button" aria-pressed="true">Diagrama</button>
+            <button id="modo-lista" type="button" aria-pressed="false">Por nome</button>
+          </div>
+        </div>
+        <div class="tree-panel">
+          <div class="tree-toolbar">
+            <label for="pessoa-busca"><span>Buscar pessoa</span>
+              <input type="search" id="pessoa-busca" placeholder="Ex. Ostilio, Recidivi, Trinci" autocomplete="off">
+            </label>
+            <label id="geracoes-controle" for="geracoes"><span>Gerações no diagrama</span>
+              <select id="geracoes">
+                <option value="4">4 gerações</option>
+                <option value="5" selected>5 gerações</option>
+                <option value="7">Todas as gerações</option>
+              </select>
+            </label>
+            <button type="button" id="voltar-raiz" class="button secondary small" hidden>Voltar para Aída</button>
+          </div>
+          <div id="tree-scroll" class="tree-scroll" tabindex="0" aria-label="Diagrama da árvore, com rolagem horizontal">
+            <div id="pedigree" class="pedigree"></div>
+          </div>
+          <div id="person-list" class="person-list" hidden></div>
+          <p id="person-status" class="sr-only" role="status"></p>
+          <div class="tree-legend">
+            <span><i class="legend-line"></i> Filiação documentada</span>
+            <span><i class="legend-line family-line"></i> Filiação confirmada pela família</span>
+            <span><i class="legend-line pending-line"></i> Filiação em pesquisa</span>
+            <span><strong>c.</strong> Data aproximada</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="acervo" class="section container">
+      <div class="section-heading">
+        <div><h2>Acervo de fontes</h2>
+        <p>Consulte os documentos, as referências dos arquivos e as notas de pesquisa.</p></div>
+      </div>
+      <div class="feature-grid" id="fontes-destaque"></div>
+      <div class="catalog">
+        <div class="catalog-tools">
+          <label for="fonte-busca"><span>Buscar no catálogo</span>
+            <input id="fonte-busca" type="search" placeholder="Pessoa, paróquia, acervo ou nº de ato">
+          </label>
+          <label for="fonte-filtro"><span>Tipo de acesso</span>
+            <select id="fonte-filtro">
+              <option value="todos">Todas as referências</option>
+              <option value="copia">Com cópia neste site</option>
+              <option value="link">Com link de consulta</option>
+              <option value="referencia">Referências de pesquisa</option>
+            </select>
+          </label>
+        </div>
+        <p id="fontes-status" class="results-label" role="status"></p>
+        <div id="fontes-lista" class="sources-list"></div>
+        <button id="mais-fontes" class="button secondary" type="button">Mostrar mais fontes</button>
+      </div>
+    </section>
+    <section id="pesquisa" class="section research">
+      <div class="container">
+        <div class="section-heading">
+          <div><h2>O que segue em pesquisa</h2>
+          <p>As perguntas em aberto e os registros que podem ajudar a respondê-las.</p></div>
+        </div>
+        <div id="pesquisa-lista" class="research-grid"></div>
+      </div>
+    </section>
+    <noscript><p class="container">Ative o JavaScript no navegador para navegar na árvore e consultar os documentos.</p></noscript>
+  </main>
+  <footer class="container footer"><strong>Arquivo da família Cerchi</strong><span>Pesquisa atualizada em 9 de dezembro de 2026</span></footer>
+  <dialog id="detalhe" aria-labelledby="detalhe-titulo">
+    <div class="dialog-bar"><button class="back" type="button" hidden>Voltar</button><button class="close" type="button" aria-label="Fechar ficha">×</button></div>
+    <div id="detalhe-corpo"></div>
+  </dialog>
+</body>
+</html>
