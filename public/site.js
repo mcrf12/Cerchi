@@ -76,7 +76,8 @@ function drawLine(fragment, x1, y1, x2, y2, evidence) {
 }
 
 function drawTree() {
-  const branch = measureBranch(root, 0, Number(generation.value));
+  const limit = generation.value === "todas" ? Infinity : Number(generation.value);
+  const branch = measureBranch(root, 0, limit);
   const { col, row, padding, cardWidth, cardHeight } = layout;
   const width = Math.max(branch.slots * col + padding * 2, scrollBox.clientWidth);
   const offset = (width - branch.slots * col) / 2;
