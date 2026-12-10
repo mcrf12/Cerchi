@@ -69,7 +69,7 @@ const pessoas = {
     resumo: "O casamento de 1822 o registra com 28 anos em San Pietro in Candeglia. A família já estava em Usella em outubro de 1823.",
     fatos: ["Casou-se com Sara Trinci em 26 de janeiro de 1822.", "Trabalhou com cobre. Estava vivo no censo de 1841 e já era falecido em março de 1866."],
     ressalva: "O nascimento e o óbito continuam em pesquisa.",
-    fontes: ["S199", "S200", "S201", "S202", "S125", "S127"],
+    fontes: ["S199", "S200", "S201", "S202", "S213", "S125", "S127"],
   },
   sara: {
     nome: "Sara Trinci", data: "c. 1796–1801", lugar: "Pistoia, Toscana",
@@ -77,7 +77,7 @@ const pessoas = {
     resumo: "Filha de Bartolomeo Trinci e Celeste Bucciantini. Casou-se com Pietro Cerchi em Candeglia em 1822 e morreu em Lucca em 29 de agosto de 1871.",
     fatos: ["O óbito informa que nasceu em Pistoia, era fiandeira e morava em Borgo a Mozzano."],
     ressalva: "As idades do casamento, do censo e do óbito sustentam estimativas diferentes de nascimento.",
-    fontes: ["S199", "S202", "S116", "S117", "S118"],
+    fontes: ["S199", "S202", "S213", "S116", "S117", "S118"],
   },
   "benedetto-cerchi": {
     nome: "Benedetto Cerchi", relacionados: ["stella", "pietro-cerchi"],
@@ -185,14 +185,17 @@ const pessoas = {
   emilia: {
     nome: "Emilia Cerchi", data: "c. 1829", lugar: "Usella, Cantagallo",
     pais: ["pietro-cerchi", "sara"], vinculo: "pesquisa",
-    resumo: "Aparece com 12 anos no domicílio de Pietro e Sara em 1841. A data de nascimento e o vínculo direto ainda estão sendo conferidos em outros registros.",
-    fontes: ["S202", "S206"],
+    resumo: "O censo de 1841 registra Emilia com 12 anos no domicílio de Pietro e Sara, em Usella.",
+    ressalva: "A data é estimada pela idade no censo. Local de nascimento e filiação aguardam confirmação. A busca nos volumes de nascimentos de Cantagallo e Prato de 1828 a 1830 ficou inconclusiva.",
+    fontes: ["S202", "S216", "S215"],
   },
   elia: {
-    nome: "Elia Cerchi", data: "c. 1832", lugar: "Usella, Cantagallo",
-    pais: ["pietro-cerchi", "sara"], vinculo: "pesquisa",
-    resumo: "Aparece com 9 anos no domicílio de Pietro e Sara em 1841. A data de nascimento e o vínculo direto ainda estão sendo conferidos em outros registros.",
-    fontes: ["S202", "S206"],
+    nome: "Elia Cerchi", data: "09 mar. 1832", lugar: "Usella, Cantagallo",
+    pais: ["pietro-cerchi", "sara"],
+    resumo: "Nasceu e foi batizado em Usella em 9 de março. O registro nomeia Pietro Cerchi e Sara Trinci como pais.",
+    fatos: ["O assento descreve Pietro como trabalhador do cobre e Sara como fiandeira.", "O censo de 1841 registra Elia aos 9 anos no domicílio dos pais."],
+    ressalva: "A capa e o catálogo indicam 1831. O termo de encerramento identifica o livro como de 1832 e confirma o total de 183 nascimentos que aparece na capa.",
+    fontes: ["S213", "S202", "S214"],
   },
   assunta: {
     nome: "Maria Assunta Cerchi", data: "18 jan. 1837", lugar: "Usella, Cantagallo",
@@ -276,6 +279,10 @@ const notasDeFonte = {
     texto: "O casamento foi celebrado em 27 de julho de 1899, na paróquia Nossa Senhora do Patrocínio, em Sacramento. O assento informa que Maria era de Castiglione e que seus pais eram Domenico Recidivi e Rosa.",
     registros: ["S01", "S04", "S110"],
   },
+  S90: {
+    texto: "O catálogo lista as duas unidades sob 1831. O termo de encerramento da unidade de segnatura 173 identifica o ano de 1832.",
+    registros: ["S214", "S217"],
+  },
   S65: {
     texto: "O nascimento ocorreu em 15 de setembro de 1870, às oito da noite. O pai, Isaia Cerchi, fabricante de cobre, declarou-o em 20 de setembro. O ato dá o nome da mãe, Faustina Ciardi, e indica a paróquia de San Giacomo, no lugar chamado alla Fabbrica.",
     registros: ["S110"],
@@ -314,10 +321,31 @@ const notasDeFonte = {
   },
   S206: {
     texto: "O casamento de 26 de janeiro de 1822 localiza Pietro e Sara em Candeglia e nomeia os quatro pais. Os nascimentos de Carolina e Rachele documentam a família em Candeglia em janeiro de 1822 e em Usella em outubro de 1823. O censo de 1841 registra Rachele aos 17 anos. A relação entre o nascimento de Benedetto, em 1825, e Isaia segue em pesquisa.",
-    registros: ["S199", "S200", "S201", "S202", "S203", "S204", "S205", "S171"],
+    registros: ["S199", "S200", "S201", "S202", "S203", "S204", "S205", "S171", "S213"],
   },
   S207: {
     texto: "Foram examinados os volumes matrimoniais de 1822 de Pistoia, Porta al Borgo, Porta Carratica, Porta Lucchese, Porta San Marco e Montale. O casamento foi localizado em Porta San Marco.",
     registros: ["S199", "S206"],
+  },
+  S213: {
+    texto: "Na imagem 3 do livro, localize o progressivo 36 na primeira coluna da página esquerda, aproximadamente a um terço da altura. A linha registra “Cerchi Elia”, Pietro e “Trinci Sara”. As colunas de nascimento e batismo trazem 9 de março. A página direita identifica Usella.",
+    registros: ["S214", "S217", "S202"],
+  },
+  S214: {
+    texto: "Na página esquerda, o registrador certifica 183 nascimentos em 1832. A capa apresenta o mesmo total. O censo de 1841 registra Elia com 9 anos, idade compatível com o ano do encerramento.",
+    registros: ["S217", "S202"],
+  },
+  S216: {
+    texto: "Foram examinadas as colunas de nomes nos volumes civis de Cantagallo e Prato de 1828 a 1830 e de Vernio de 1829. A busca ficou inconclusiva. O repertório feminino de Florença permite ampliar a consulta por sobrenome a outros municípios e anos entre 1828 e 1834.",
+    registros: ["S202", "S215"],
+    volumes: [
+      ["Cantagallo, 1828", "https://antenati.cultura.gov.it/ark:/12657/an_ua36223091"],
+      ["Cantagallo, 1829", "https://antenati.cultura.gov.it/ark:/12657/an_ua36223339"],
+      ["Cantagallo, 1830", "https://antenati.cultura.gov.it/ark:/12657/an_ua36223587"],
+      ["Prato, 1828", "https://antenati.cultura.gov.it/ark:/12657/an_ua36223247"],
+      ["Prato, 1829", "https://antenati.cultura.gov.it/ark:/12657/an_ua36223495"],
+      ["Prato, 1830", "https://antenati.cultura.gov.it/ark:/12657/an_ua36223744"],
+      ["Vernio, 1829", "https://antenati.cultura.gov.it/ark:/12657/an_ua36223549"],
+    ],
   },
 };

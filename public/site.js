@@ -350,6 +350,11 @@ function sourceDetail(id) {
     links.append(externalLink("Consultar origem", source.url, source.digitalizacao ? "button secondary" : "button primary"));
   }
   if (links.childElementCount) detail.append(links);
+  if (note?.volumes?.length) {
+    const volumes = el("div", "document-actions");
+    for (const [label, url] of note.volumes) volumes.append(externalLink(label, url, "button secondary"));
+    detail.append(el("h3", "detail-subtitle", "Volumes consultados"), volumes);
+  }
   if (note?.registros.length) detail.append(el("h3", "detail-subtitle", "Registros citados"), ...note.registros.map(sourceRow));
   const records = orderedPeople.filter(([, person]) => person.fontes?.includes(id)).map(([person]) => person);
   detail.append(relatedGroup("Pessoas que citam esta fonte", records));

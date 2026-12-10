@@ -723,7 +723,7 @@ const acervo = {
   },
   "S89": {
     "titulo": "Nascimento de Faustina Ciardi",
-    "arquivo": "Portale Antenati — nascimentos de Cantagallo, 1831, segnature 160 e 173",
+    "arquivo": "Portale Antenati — nascimentos de Cantagallo, 1831 e 1832, segnature 160 e 173",
     "categoria": "Volumes civis primários — registro histórico da busca",
     "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36223835",
     "evidencia": "Inconclusiva",
@@ -1786,5 +1786,46 @@ const acervo = {
     "nota": "Unidade de 1790 a 1806 com índice de nascimentos. A ficha descreve o livro.",
     "paroquia": "San Lorenzo a Usella",
     "cota": "BeWeB, unidade 4866"
+  },
+  "S213": {
+    "titulo": "Nascimento e batismo de Elia Cerchi em Usella",
+    "arquivo": "Archivio di Stato di Firenze · Stato civile preunitario · Cantagallo, Nati",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36224051/0n1xrkl",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "Segnatura 173, fólio 159, imagem 3, progressivo 36",
+    "evidencia": "Filiação documentada",
+    "nota": "Assento de 9 de março. A datação em 1832 se apoia no termo de encerramento e é compatível com a idade registrada no censo."
+  },
+  "S214": {
+    "titulo": "Termo de encerramento do livro de nascimentos de Cantagallo de 1832",
+    "arquivo": "Archivio di Stato di Firenze · Stato civile preunitario · Cantagallo, Nati",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36224051/wXDVz8v",
+    "cota": "Segnatura 173, imagem 10",
+    "nota": "Termo assinado em Florença em 12 de fevereiro de 1833."
+  },
+  "S215": {
+    "titulo": "Repertório feminino de nascimentos para a busca de Emilia Cerchi",
+    "arquivo": "Archivio di Stato di Firenze · Inventário M/10 do estado civil pré-unitário",
+    "categoria": "Instrumento de pesquisa",
+    "url": "https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/m10_stato_civile.pdf#page=24",
+    "cota": "Página impressa 16, n. 11720, bobina 83, Cecconi–Cuzzani",
+    "nota": "A faixa de sobrenomes inclui Cerchi. A unidade abrange 1828 a 1834."
+  },
+  "S216": {
+    "titulo": "Busca pelo nascimento de Emilia Cerchi",
+    "arquivo": "Pesquisa própria · Cantagallo, Prato e Vernio",
+    "categoria": "Log de pesquisa",
+    "evidencia": "Inconclusiva",
+    "nota": "A estimativa de nascimento em torno de 1829 vem da idade de 12 anos no censo de 1841."
+  },
+  "S217": {
+    "titulo": "Capa do livro de nascimentos de Cantagallo com a datação de 1831",
+    "arquivo": "Archivio di Stato di Firenze · Stato civile preunitario · Cantagallo, Nati",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36224051/w9AJMal",
+    "cota": "Segnatura 173, fólio 157, imagem 1",
+    "nota": "Na página direita, a capa traz 1831 e um total de 183 nascimentos. A imagem 10 atribui esse total a 1832."
   }
 };
