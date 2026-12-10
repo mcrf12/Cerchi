@@ -7,7 +7,7 @@ Abra [public/index.html](public/index.html) no navegador para revisar o protóti
 - `public/dados.js` reúne pessoas, relações, fatos, ressalvas e as fontes citadas em cada ficha. As pessoas e as fontes têm identificadores estáveis.
 - `public/acervo.js` reúne o catálogo de fontes extraído do inventário da pesquisa. Cada item mantém a referência do arquivo, a descrição, o grau de evidência e o link original quando disponível.
 - `public/trechos.js` reúne as marcações e as leituras dos manuscritos. As posições são percentuais da página inteira e precisam ser conferidas se a imagem de origem for substituída.
-- `public/assets/documentos` contém as cópias selecionadas para consulta neste protótipo. Os volumes integrais, cópias de páginas de serviços autenticados e originais fornecidos pela família ficam no arquivo de pesquisa local. O catálogo indica o que está disponível neste site e o que exige consulta ao acervo de origem.
+- `public/assets/documentos` contém as cópias selecionadas para consulta no site. Os extratos de Ostilio e Quinto mostram os campos genealógicos. Os originais familiares, os volumes integrais e as cópias de páginas de serviços autenticados ficam no arquivo local. O campo `digitalizacao` leva à página exata ou ao PDF no acervo de origem.
 
 ## Netlify
 

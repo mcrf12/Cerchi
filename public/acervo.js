@@ -1,18 +1,20 @@
 const acervo = {
   "S01": {
-    "titulo": "Quinto Pellegrino Cerchi; pais Ostilio e Maria Recidivi",
+    "titulo": "Extrato de nascimento de Quinto Pellegrino Cerchi",
     "arquivo": "Comune di Villa Collemandina — extrato de nascimento 48/1912",
     "categoria": "Documento familiar",
     "evidencia": "Muito alta",
-    "nota": "Documento da família. Cópia preservada no arquivo familiar.",
+    "nota": "Extrato do registro civil fornecido pela família. A imagem mostra os campos de nascimento e filiação.",
     "paroquia": "Villa Collemandina, Lucca",
-    "cota": "Ato civil 48/1912"
+    "cota": "Ato civil 48/1912",
+    "imagem": "assets/documentos/S01.webp"
   },
   "S02": {
     "titulo": "Dante, Zelinda e Ostilio; 04/04/1895",
     "arquivo": "Museu da Imigração — livro 047 p.274 família 55130",
     "categoria": "Registro primário Brasil",
     "url": "https://museudaimigracao.com/acervo/registro-de-matricula/detalhes?id=574532&livro=047&pagina=274&familia=55130",
+    "digitalizacao": "https://museudaimigracao.com/uploads/portal/acervo/livros/pdfs/L047_274.pdf",
     "evidencia": "Alta",
     "nota": "Ostilio é descrito como irmão de Dante"
   },
@@ -21,6 +23,7 @@ const acervo = {
     "arquivo": "Museu da Imigração — livro 057 p.089 família 39360",
     "categoria": "Registro primário Brasil",
     "url": "https://museudaimigracao.com/acervo/registro-de-matricula/detalhes?id=738096&livro=057&pagina=089&familia=39360",
+    "digitalizacao": "https://museudaimigracao.com/uploads/portal/acervo/livros/pdfs/L057_089.pdf",
     "evidencia": "Alta",
     "nota": "Corrobora casal, idade e profissão de Dante"
   },
@@ -29,6 +32,7 @@ const acervo = {
     "arquivo": "Museu da Imigração — livro 053 p.499 família 108470",
     "categoria": "Registro primário Brasil",
     "url": "https://museudaimigracao.com/acervo/registro-de-matricula/detalhes?id=706806&livro=053&pagina=499&familia=108470",
+    "digitalizacao": "https://museudaimigracao.com/uploads/portal/acervo/livros/pdfs/L053_499.pdf",
     "evidencia": "Alta para o grupo; média para a ligação",
     "nota": "Maria de 15 anos é candidata, não identidade demonstrada"
   },
@@ -517,12 +521,12 @@ const acervo = {
     "nota": "Orienta o primeiro alvo paroquial; requer confirmação do arquivo"
   },
   "S65": {
-    "titulo": "Ostilio Cerchi; pais Isaia Cerchi e Faustina Ciardi; três avós",
+    "titulo": "Assento original de nascimento de Ostilio Cerchi",
     "arquivo": "FamilySearch — Borgo a Mozzano, nascimento ato 278/1870",
     "categoria": "Registro civil primário",
-    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9WQ-YZBR?view=fullText&lang=pt&groupId=M97N-PGQ",
+    "digitalizacao": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9WQ-YZBR?view=fullText&lang=pt&groupId=M97N-PGQ",
     "evidencia": "Muito alta",
-    "nota": "Prova nascimento, filiação, residência e profissão; ato continua na imagem 983",
+    "nota": "O visualizador abre na continuação, imagem 983. Volte uma página para ler o começo do ato na imagem 982. O extrato fornecido pela família está disponível como imagem em uma ficha própria.",
     "paroquia": "Borgo a Mozzano, Lucca",
     "cota": "Ato civil 278/1870, imagens 982–983"
   },
@@ -571,6 +575,7 @@ const acervo = {
     "arquivo": "FamilySearch — proclamas nº 35, Borgo a Mozzano, 1884",
     "categoria": "Registro civil primário",
     "url": "https://www.familysearch.org/ark:/61903/1:1:XWTV-SJR2?lang=pt",
+    "digitalizacao": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99W7-G9YB?cc=2043811&lang=pt",
     "evidencia": "Muito alta para filiação e intenção matrimonial",
     "nota": "Ernesto, c.1857, filho de Isaia Cerchi e Faustina Ciardi; Isaia vivo em 17/06/1884"
   },
@@ -579,6 +584,7 @@ const acervo = {
     "arquivo": "FamilySearch — casamento nº 9, Palermo, 1892",
     "categoria": "Registro civil primário",
     "url": "https://www.familysearch.org/ark:/61903/1:1:XQKH-TKJ4?lang=pt",
+    "digitalizacao": "https://www.familysearch.org/ark:/61903/3:1:3QS7-997B-VCSY?cc=2051639&lang=pt",
     "evidencia": "Muito alta",
     "nota": "Maria Concetta nasceu em 19/12/1863; filha do falecido Isaia e de Faustina; limita óbito de Isaia a 1884–1892"
   },
@@ -587,6 +593,7 @@ const acervo = {
     "arquivo": "FamilySearch — proclamas nº 5, Borgo a Mozzano, 1895",
     "categoria": "Registro civil primário",
     "url": "https://www.familysearch.org/ark:/61903/1:1:XWTV-9TJG?lang=pt",
+    "digitalizacao": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9W7-GQG?cc=2043811&lang=pt",
     "evidencia": "Muito alta para filiação e intenção matrimonial",
     "nota": "Prova Dante filho do falecido Isaia e Faustina; natural de Borgo a Mozzano"
   },
@@ -595,6 +602,7 @@ const acervo = {
     "arquivo": "FamilySearch — óbito nº 35 de Severino Cerchi, 1890",
     "categoria": "Registro civil primário",
     "url": "https://www.familysearch.org/ark:/61903/1:1:XWTJ-PGQ8?lang=pt",
+    "digitalizacao": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89W7-S86X?cc=2043811&lang=pt",
     "evidencia": "Muito alta para filiação e óbito",
     "nota": "Severino morreu em 23/01/1890 aos quatro anos; expande a geração dos sobrinhos de Ostilio"
   },
@@ -695,12 +703,15 @@ const acervo = {
     "nota": "26/04/1855 em S. Lorenzo a Usella; comprova Pietro Cerchi + Sara Trinci e Benedetto Ciardi + Rosa; leitura Trinci corrigida pelo censo de 1841 e pelo óbito de 1871"
   },
   "S87": {
-    "titulo": "Nascimento, pais e avós",
+    "titulo": "Nascimento de Enrico Leopoldo Cerchi, registrado como Enrico",
     "arquivo": "Portale Antenati — nascimento Enrico/Leopoldo Cerchi, 1855",
     "categoria": "Registro de nascimento/batismo primário",
     "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36228524/LD29bKq",
     "evidencia": "Muito alta",
-    "nota": "12/08/1855 em Usella; o livro usa Enrico, enquanto documentos adultos usam Leopoldo; data, lugar e pais idênticos"
+    "nota": "12/08/1855 em Usella; o livro usa Enrico, enquanto documentos adultos usam Leopoldo; data, lugar e pais idênticos",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "Nati 1855, segnatura 1220, imagem 66, primeira linha",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36228524/LD29bKq"
   },
   "S88": {
     "titulo": "Nascimento de Isaia Cerchi",
@@ -731,16 +742,21 @@ const acervo = {
     "arquivo": "Portale Antenati e FamilySearch — óbito nº 1044, Prato, 1868",
     "categoria": "Registro civil primário",
     "url": "https://www.familysearch.org/ark:/61903/1:1:Q2Y3-GPHL?lang=pt",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua19867504/02gxWZ3",
+    "cota": "Prato, Morti 1868, segnatura 33, parte 2, imagem 196, ato 1044",
     "evidencia": "Muito alta para filiação do próprio Angiolo",
-    "nota": "Candidato muito forte a irmão de Faustina; morreu em 13/10/1868"
+    "nota": "O ato 1044 começa no canto inferior esquerdo. A referência a Benedetto e Rosa está na continuação, na página direita."
   },
   "S92": {
     "titulo": "Lodovico Ciardi e Teresa Langianni; pais do noivo; Benedetto já falecido",
     "arquivo": "Portale Antenati e FamilySearch — casamento nº 200, Prato, 1867",
     "categoria": "Registro civil primário",
     "url": "https://www.familysearch.org/ark:/61903/1:1:Q2M9-F1H8?lang=pt",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua19860469/LzkrP2P",
+    "continuacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua19860469/5vGqY2r",
+    "cota": "Prato, Matrimoni 1867, segnatura 21, parte 2, imagens 20–21, ato 200",
     "evidencia": "Muito alta para filiação do próprio Lodovico e limite de óbito de Benedetto",
-    "nota": "A imagem ampliada diz figlio del fu Benedetto; candidato muito forte a irmão de Faustina"
+    "nota": "O ato 200 começa na metade inferior da página direita. Na imagem seguinte, procure Lodovico e a expressão figlio del fu Benedetto no início da página esquerda."
   },
   "S93": {
     "titulo": "Teresa Ciardi; pais Benedetto Ciardi e Rosa; marido Luigi Pieri",
@@ -748,7 +764,9 @@ const acervo = {
     "categoria": "Registro civil primário",
     "url": "https://www.familysearch.org/ark:/61903/1:1:VR8V-ZBQ?lang=pt",
     "evidencia": "Muito alta para filiação da própria Teresa",
-    "nota": "Nascida em Vaiano c.1830; candidata muito forte a irmã de Faustina"
+    "nota": "No alto da página direita, ato 103. O nome de Teresa está também na margem direita.",
+    "cota": "Prato, Morti 1900, segnatura 357, parte 1, f. 27, ato 103",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua19872461/wEDoPP6"
   },
   "S94": {
     "titulo": "Clementina Ciardi; pais Benedetto Ciardi e Rosa",
@@ -756,7 +774,9 @@ const acervo = {
     "categoria": "Índice de registro civil primário",
     "url": "https://www.familysearch.org/ark:/61903/1:1:VR8J-BLF?lang=pt",
     "evidencia": "Alta",
-    "nota": "Nascida em Sofignano c.1826; candidata muito forte a irmã de Faustina"
+    "nota": "No alto da página direita, ato 347. O nome de Clementina está também na margem direita.",
+    "cota": "Prato, Morti 1899, segnatura 348, parte 1, f. 88, ato 347",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua19872458/Lpz2oxo"
   },
   "S95": {
     "titulo": "Maria Rosa Macii; marido Benedetto Ciardi; pais Pietro Paolo Macii e Francesca Muti",
@@ -883,11 +903,14 @@ const acervo = {
     "nota": "As duas séries cobrem Faustina, Benedetto e Maria Rosa; não provam os atos individuais"
   },
   "S110": {
-    "titulo": "Nascimento em 15/09/1870; pais Isaia Cerchi e Faustina Ciardi",
+    "titulo": "Extrato de nascimento de Ostilio Cerchi",
     "arquivo": "Comune di Borgo a Mozzano — extrato de nascimento nº 278 de Ostilio Cerchi",
     "categoria": "Documento oficial fornecido pela família",
     "evidencia": "Muito alta",
-    "nota": "Documento da família. Consulte também a referência do ato civil."
+    "nota": "Extrato do registro civil fornecido pela família. A imagem mostra o número do ato e os campos de nascimento e filiação.",
+    "paroquia": "Borgo a Mozzano, Lucca",
+    "cota": "Ato civil 278/1870",
+    "imagem": "assets/documentos/S110.webp"
   },
   "S111": {
     "titulo": "Benedetto Ciardi; pais Lodovico Ciardi e Teresa Lanzianni",

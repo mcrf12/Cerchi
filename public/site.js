@@ -4,7 +4,7 @@ const byId = (id) => document.getElementById(id);
 const fold = (text) => text.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 const orderedPeople = Object.entries(pessoas).sort(([, a], [, b]) => a.nome.localeCompare(b.nome, "pt-BR"));
 const orderedSources = Object.keys(acervo).reverse();
-const docLabels = { copia: "Cópia no site", link: "Consulta externa", referencia: "Referência" };
+const docLabels = { copia: "Cópia no site", recorte: "Imagem no site", digitalizacao: "Digitalização no acervo", link: "Consulta externa", referencia: "Referência" };
 const relationshipLabels = { familia: "Filiação confirmada pela família", pesquisa: "Filiação em pesquisa" };
 const scrollBox = byId("tree-scroll");
 const tree = byId("pedigree");
@@ -142,6 +142,8 @@ function renderPeople() {
 
 function sourceType(source) {
   if (source.copia) return "copia";
+  if (source.imagem) return "recorte";
+  if (source.digitalizacao) return "digitalizacao";
   if (source.url) return "link";
   return "referencia";
 }
@@ -160,8 +162,9 @@ function renderSources() {
   const type = sourceFilter.value;
   const matches = orderedSources.filter((id) => {
     const source = acervo[id];
-    if (type === "link" && !source.url) return false;
-    if (type !== "link" && type !== "todos" && sourceType(source) !== type) return false;
+    if (type === "link" && !source.url && !source.digitalizacao) return false;
+    if (type === "imagem" && !source.imagem) return false;
+    if (type === "referencia" && sourceType(source) !== "referencia") return false;
     const text = fold([id, source.titulo, source.arquivo, source.categoria, source.paroquia, source.cota, source.nota].filter(Boolean).join(" "));
     return search.split(/\s+/).every((word) => text.includes(word));
   });
@@ -302,9 +305,10 @@ function documentPreview(source, parts) {
   for (const [index, part] of parts.entries()) block.append(excerpt(source, part, index + 1));
 
   const page = el("details", "document-page");
-  page.append(el("summary", "", "Ver localização na página inteira"));
+  const pageLabel = source.copia ? "Ver localização na página inteira" : "Ver localização no extrato";
+  page.append(el("summary", "", pageLabel));
   const markedPage = el("div", "marked-page");
-  markedPage.append(manuscriptImage(source, "Página inteira com a localização numerada dos trechos."));
+  markedPage.append(manuscriptImage(source, "Imagem do documento com a localização numerada dos trechos."));
   for (const [index, part] of parts.entries()) {
     const [left, top, right, bottom] = part.area;
     const marker = el("span", "page-marker");
@@ -339,7 +343,12 @@ function sourceDetail(id) {
   if (source.imagem) detail.append(documentPreview(source, trechosDosDocumentos[id] || []));
   const links = el("div", "document-actions");
   if (source.copia) links.append(externalLink("Abrir cópia integral", source.copia, "button secondary"));
-  if (source.url) links.append(externalLink("Consultar origem", source.url, "button primary"));
+  else if (source.imagem) links.append(externalLink("Abrir imagem do extrato", source.imagem, "button secondary"));
+  if (source.digitalizacao) links.append(externalLink("Abrir digitalização no acervo", source.digitalizacao, "button primary"));
+  if (source.continuacao) links.append(externalLink("Ver página seguinte", source.continuacao, "button secondary"));
+  if (source.url && source.url !== source.digitalizacao) {
+    links.append(externalLink("Consultar origem", source.url, source.digitalizacao ? "button secondary" : "button primary"));
+  }
   if (links.childElementCount) detail.append(links);
   if (note?.registros.length) detail.append(el("h3", "detail-subtitle", "Registros citados"), ...note.registros.map(sourceRow));
   const records = orderedPeople.filter(([, person]) => person.fontes?.includes(id)).map(([person]) => person);

@@ -1,6 +1,15 @@
 // As coordenadas de cada trecho são [esquerda, topo, direita, base],
 // em porcentagem da página original, com origem no canto superior esquerdo.
 const trechosDosDocumentos = {
+  S01: [
+    { area: [48, 32.8, 98, 66.9], rotulo: "Nascimento e nome de Quinto", leitura: "Quinto Pellegrino Cerchi nasceu em 24 de novembro de 1912 em Villa Collemandina." },
+    { area: [48, 66.4, 98, 99], rotulo: "Campos dos pais", leitura: "O pai é Ostilio Cerchi. A mãe é Maria Recidivi." },
+  ],
+  S110: [
+    { area: [52, 24, 98, 35.8], rotulo: "Número do ato no alto do extrato", leitura: "Ato de nascimento 278, do Comune de Borgo a Mozzano." },
+    { area: [4, 38.9, 61, 69], rotulo: "Data e nome de Ostilio, campos 4 a 6", leitura: "Ostilio Cerchi, nascido em 15 de setembro de 1870." },
+    { area: [31, 66.3, 95, 97.8], rotulo: "Pai e mãe, campos 8 e 9", leitura: "Isaia Cerchi e Faustina Ciardi." },
+  ],
   S95: [
     { area: [77, 52, 95, 66], rotulo: "Número do ato e anotação na margem", leitura: "Ato 472, no lado direito da página." },
     { area: [51, 62, 77.5, 75], rotulo: "Filiação e casamento no texto do óbito", leitura: "Rosa Macii, filha de Pietro Paolo Macii e Francesca Muti, era esposa de Benedetto Ciardi." },

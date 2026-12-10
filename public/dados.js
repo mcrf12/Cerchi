@@ -4,7 +4,8 @@ const pessoas = {
     pais: ["quinto"], relacionados: ["olga"], vinculo: "familia",
     resumo: "Nascida em Sacramento, Aída é o ponto de partida desta árvore. A família confirmou sua filiação a Quinto Pellegrino Cerchi.",
     fatos: ["Casou-se com David de Souza Ribeiro."],
-    ressalva: "Os dados desta geração vêm do relato familiar. Olga aparece na pesquisa como esposa de Quinto.",
+    ressalva: "Os dados desta geração vêm do relato familiar. Olga aparece na pesquisa como esposa de Quinto. O extrato abaixo documenta o nascimento de Quinto.",
+    fontes: ["S01"],
   },
   quinto: {
     nome: "Quinto Pellegrino Cerchi", nomeNoDiagrama: "Quinto Cerchi", data: "24 nov. 1912", lugar: "Villa Collemandina, Lucca",
@@ -25,14 +26,14 @@ const pessoas = {
     resumo: "O registro de nascimento o identifica como filho de Isaia Cerchi e Faustina Ciardi. O nome aparece em matrícula de imigração de 1895.",
     fatos: ["Nasceu em Borgo a Mozzano, ato civil 278 de 1870.", "Casou-se com Maria Recidivi em 27 de julho de 1899, em Sacramento, na paróquia de Nossa Senhora do Patrocínio."],
     ressalva: "O registro de óbito continua em pesquisa.",
-    fontes: ["S65", "S110", "S02", "S16"],
+    fontes: ["S110", "S65", "S02", "S16"],
   },
   "maria-recidivi": {
     nome: "Maria Recidivi", data: "c. 1880–1882", lugar: "Castiglione di Garfagnana",
     pais: ["domenico", "rosa-recidivi"], relacionados: ["ostilio"],
     resumo: "O casamento em Sacramento informa que Maria era natural de Castiglione e filha de Domenico Recidivi e Rosa.",
     ressalva: "A ligação com o grupo Recidivi matriculado no Brasil em 1896 segue em pesquisa. Isola é uma pista para localizar o nascimento.",
-    fontes: ["S16", "S04", "S46", "S64"],
+    fontes: ["S01", "S16", "S04", "S46", "S64"],
   },
   domenico: {
     nome: "Domenico Recidivi", lugar: "Garfagnana, Toscana",
@@ -263,6 +264,42 @@ const linhasDePesquisa = [
 ];
 
 const notasDeFonte = {
+  S02: {
+    texto: "Na matrícula da Hospedaria, procure a família 55130 na página 274 do livro 47. O grupo reúne Dante, Zelinda e Ostilio Cerchi. Ostilio é registrado como irmão de Dante.",
+    registros: ["S110", "S73"],
+  },
+  S04: {
+    texto: "Na página 499 do livro 53, procure a família 108470. O grupo inclui Domenico, Rosa e uma Maria de 15 anos. O casamento de 1899 identifica os pais da noiva. A correspondência com a passageira ainda está em pesquisa.",
+    registros: ["S16"],
+  },
+  S16: {
+    texto: "O casamento foi celebrado em 27 de julho de 1899, na paróquia Nossa Senhora do Patrocínio, em Sacramento. O assento informa que Maria era de Castiglione e que seus pais eram Domenico Recidivi e Rosa.",
+    registros: ["S01", "S04", "S110"],
+  },
+  S65: {
+    texto: "O nascimento ocorreu em 15 de setembro de 1870, às oito da noite. O pai, Isaia Cerchi, fabricante de cobre, declarou-o em 20 de setembro. O ato dá o nome da mãe, Faustina Ciardi, e indica a paróquia de San Giacomo, no lugar chamado alla Fabbrica.",
+    registros: ["S110"],
+  },
+  S87: {
+    texto: "Procure Cerchi Enrico na primeira linha da página, logo abaixo dos cabeçalhos. À esquerda aparecem a data, o pai Isaia e o avô Pietro. À direita estão Faustina Ciardi, o avô Benedetto e a paróquia de Usella.",
+    registros: ["S82", "S83"],
+  },
+  S71: {
+    texto: "Nos proclamas de 17 de junho de 1884, procure Ernesto Cerchi e Natalina Barsanti no nº 35. O registro nomeia os pais de Ernesto, Isaia Cerchi e Faustina Ciardi.",
+    registros: ["S171", "S74"],
+  },
+  S72: {
+    texto: "No ato 9 de Palermo, de 30 de abril de 1892, procure Maria Concetta Cerchi e Salvatore Pipitone. A noiva consta como filha do falecido Isaia e de Faustina. Os anexos dão a data de nascimento de Maria Concetta.",
+    registros: ["S80", "S171"],
+  },
+  S73: {
+    texto: "Nos proclamas nº 5 de Borgo a Mozzano, procure Dante Cerchi e Zelinda Motroni. O registro indica que Dante era filho de Isaia Cerchi e Faustina Ciardi.",
+    registros: ["S02", "S110", "S171"],
+  },
+  S92: {
+    texto: "A continuação do ato tem os dados dos noivos. Ela identifica Lodovico como filho do falecido Benedetto Ciardi.",
+    registros: ["S185"],
+  },
   S186: {
     texto: "A entrada de Vaiano registra o casamento de Benedetto Ciardi e Rosa Macii em 25 de janeiro de 1823. O registro identifica Pietro Ciardi e Teresa Falcini como pais do noivo. A filiação de Rosa é corroborada pelo óbito de 1869, e o ato de nascimento de Faustina liga o casal à geração seguinte.",
     registros: ["S185", "S95", "S168", "S210"],
