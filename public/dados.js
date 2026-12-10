@@ -121,34 +121,34 @@ const pessoas = {
     resumo: "Marido de Teresa Falcini. Seu óbito e os registros de seus filhos associam a família a Vaiano.",
     fatos: ["Morreu em 22 de março de 1837.", "O nascimento de Angiolo Maria registra Pietro como filho do falecido Ferdinando Ciardi."],
     ressalva: "O sobrenome de sua mãe, Alessandra, está parcialmente encoberto no óbito. A leitura provável é Stoppioni.",
-    fontes: ["S185", "S191", "S195", "S197", "S198"],
+    fontes: ["S185", "S191", "S195", "S197", "S198", "S237", "S238", "S240"],
   },
   "teresa-falcini": {
     nome: "Teresa Falcini", data: "c. 1775 · † 1829", lugar: "Vaiano, Toscana",
     pais: ["giuseppe-falcini", "felice"], relacionados: ["pietro-ciardi", "benedetto-ciardi"],
     resumo: "Esposa de Pietro Ciardi. Seu óbito, em 3 de setembro de 1829, registra os pais Giuseppe Falcini e Felice Pelagatti.",
-    fontes: ["S185", "S190", "S195", "S197"],
+    fontes: ["S185", "S190", "S195", "S197", "S237", "S238"],
   },
   ferdinando: {
     nome: "Ferdinando Ciardi", relacionados: ["alessandra", "pietro-ciardi"],
-    resumo: "Pai de Pietro Ciardi. Já era falecido quando nasceu seu neto Angiolo Maria, em 1812.",
-    fontes: ["S191", "S195", "S197"],
+    resumo: "Pai de Pietro Ciardi. Já era falecido em 10 de setembro de 1809, quando seu neto Ferdinando Maria nasceu.",
+    fontes: ["S191", "S195", "S197", "S237", "S239", "S240"],
   },
   alessandra: {
     nome: "Alessandra Stoppioni", relacionados: ["ferdinando", "pietro-ciardi"],
     resumo: "O óbito de Pietro Ciardi identifica sua mãe como Alessandra.",
     ressalva: "Stoppioni é a leitura provável da grafia parcialmente encoberta no assento.",
-    fontes: ["S191", "S192"],
+    fontes: ["S191", "S192", "S237"],
   },
   "giuseppe-falcini": {
     nome: "Giuseppe Falcini", relacionados: ["felice", "teresa-falcini"],
     resumo: "Pai de Teresa Falcini. Está nomeado no óbito da filha e nos nascimentos dos netos.",
-    fontes: ["S190", "S195", "S197"],
+    fontes: ["S190", "S195", "S197", "S237"],
   },
   felice: {
     nome: "Felice Pelagatti", relacionados: ["giuseppe-falcini", "teresa-falcini"],
     resumo: "Mãe de Teresa Falcini, registrada no óbito da filha em 1829.",
-    fontes: ["S190"],
+    fontes: ["S190", "S237"],
   },
   "pietro-macii": {
     nome: "Pietro Paolo Macii", relacionados: ["francesca", "rosa-macii"],
@@ -272,14 +272,28 @@ const pessoas = {
 };
 
 const linhasDePesquisa = [
+  { lugar: "Candeglia · Pistoia", titulo: "Os pais de Benedetto Cerchi e Stella", texto: "Buscar o casamento de Benedetto e Stella no livro de San Pietro in Candeglia, a partir de 1748 e até por volta de 1794, quando Pietro teria nascido. A mesma série pode revelar os pais de Bartolomeo Trinci e Celeste Bucciantini.", pessoa: "benedetto-cerchi", fonte: "S209" },
+  { lugar: "San Salvatore a Vaiano", titulo: "As famílias Ciardi e Falcini no século XVIII", texto: "O inventário localiza o levantamento dos domicílios de 1772 a 1794. Procurar Pietro Ciardi e Teresa Falcini nos domicílios dos pais para localizar possíveis avós e identificar as paróquias de origem.", pessoa: "ferdinando", fonte: "S237" },
+  { lugar: "Santi Vito e Modesto a Sofignano", titulo: "O casamento de Pietro Ciardi e Teresa Falcini", texto: "O catálogo identifica o livro de 1781 a 1807. Procurar o casal na década de 1790 e cruzar os dados dos pais com os domicílios de Vaiano e os óbitos de Sofignano.", pessoa: "teresa-falcini", fonte: "S238" },
   { lugar: "Borgo a Mozzano · Usella", titulo: "O óbito de Pietro Cerchi", texto: "Os proclamas de Assunta associam o domicílio de seus pais a Borgo a Mozzano. A busca segue nas duplicatas paroquiais de Lucca, no índice civil local de 1866 e nos anos de Cantagallo que ainda faltam.", pessoa: "pietro-cerchi", fonte: "S59" },
-  { lugar: "Candeglia · Pistoia", titulo: "Os pais de Pietro e Sara", texto: "Buscar o casamento dos pais de Pietro e dos pais de Sara, além dos batismos do casal. Uma segunda fonte pode confirmar a grafia de Tonini.", pessoa: "pietro-cerchi", fonte: "S209" },
   { lugar: "San Lorenzo a Usella · Cantagallo", titulo: "O nascimento de Isaia", texto: "O livro paroquial de batismos cobre 1825 e tem índice. A entrada de Benedetto pode esclarecer se os dois prenomes eram usados pela mesma pessoa.", pessoa: "isaia", fonte: "S220" },
   { lugar: "Vaiano · Sofignano", titulo: "O batismo de Benedetto Ciardi", texto: "Usar os pais identificados no casamento de 1823 para procurar o batismo por volta de 1799 nos livros paroquiais disponíveis.", pessoa: "benedetto-ciardi", fonte: "S211" },
   { lugar: "Castiglione di Garfagnana", titulo: "O ramo Recidivi", texto: "Procurar os batismos de filhos de Domenico e Rosa nas paróquias de Castiglione para confirmar o domicílio e descobrir o sobrenome de Rosa.", pessoa: "maria-recidivi", fonte: "S61" },
 ];
 
 const notasDeFonte = {
+  S237: {
+    texto: "Procurar Ferdinando Ciardi com Alessandra e o filho Pietro, nascido por volta de 1768. Procurar também Giuseppe Falcini com Felice Pelagatti e a filha Teresa, nascida por volta de 1775. Cruzar idade, parentesco e domicílio antes de ligar qualquer nome novo à árvore.",
+    registros: ["S190", "S191", "S238"],
+  },
+  S238: {
+    texto: "A primeira pista para localizar o casamento é o domicílio de Pietro e Teresa em Vaiano no nascimento do filho em 1809. Sofignano é uma paróquia próxima com livro de casamentos sobrevivente para a janela pesquisada.",
+    registros: ["S197", "S237", "S239"],
+  },
+  S240: {
+    texto: "O trecho consultado registra outros Ciardi com pais diferentes. Para chegar à geração anterior, a próxima fonte é o levantamento paroquial dos domicílios de Vaiano de 1772 a 1794.",
+    registros: ["S191", "S197", "S237"],
+  },
   S56: {
     texto: "Para Ernesto, procure a classe dos nascidos em 1857, na Leva de 1877, folhas 34r–61v. Para Dante, a mesma unidade cobre as classes de 1859 e 1860. A ficha descreve o volume. As entradas individuais ainda precisam ser consultadas.",
     registros: ["S232", "S55", "S57"],

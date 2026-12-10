@@ -2006,5 +2006,47 @@ const acervo = {
     "url": "https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/m10_stato_civile.pdf#page=35",
     "cota": "Inventário M/10, página impressa 27, Morti maschi",
     "evidencia": "Confirma as cotas dos índices. Entrada de Pietro ainda em pesquisa."
+  },
+  "S237": {
+    "titulo": "Levantamento dos domicílios de San Salvatore a Vaiano de 1772 a 1794",
+    "arquivo": "BeWeB · Archivio storico diocesano di Prato",
+    "categoria": "Catálogo paroquial",
+    "url": "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/5187.html",
+    "paroquia": "San Salvatore a Vaiano",
+    "cota": "Stato d’anime, registro n.º 1, unidade BeWeB 5187, ficha n.º 5188",
+    "evidencia": "Registro localizado no inventário. Páginas dos domicílios por consultar.",
+    "nota": "A descrição inclui a abertura do levantamento de 1794, que também abrange a antiga paróquia de San Leonardo a Casi."
+  },
+  "S238": {
+    "titulo": "Livro de casamentos de Sofignano de 1781 a 1807",
+    "arquivo": "BeWeB · Archivio storico diocesano di Prato",
+    "categoria": "Catálogo paroquial",
+    "url": "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/1300.html",
+    "paroquia": "Santi Vito e Modesto a Sofignano",
+    "cota": "Libro dei matrimoni, n.º 1, 36 folhas, unidade BeWeB 1300, ficha n.º 1301",
+    "evidencia": "Inventário de 20/01/1781 a 06/04/1807. Assentos por consultar.",
+    "nota": "A próxima busca no manuscrito é pelo casamento de Pietro Ciardi e Teresa Falcini, começando pela década de 1790. O assento pode trazer dados sobre os pais e as paróquias de origem dos noivos."
+  },
+  "S239": {
+    "titulo": "Livro de óbitos de Sofignano de 1781 a 1801",
+    "arquivo": "BeWeB · Archivio storico diocesano di Prato",
+    "categoria": "Catálogo paroquial",
+    "url": "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/1299.html",
+    "paroquia": "Santi Vito e Modesto a Sofignano",
+    "cota": "Libro dei morti, n.º 1, unidade BeWeB 1299, ficha n.º 1300",
+    "evidencia": "Inventário de 01/01/1781 a 21/07/1801. Assentos por consultar.",
+    "nota": "Ferdinando Ciardi já era falecido em setembro de 1809. O livro oferece uma primeira janela de busca, caso ele tenha morrido em Sofignano."
+  },
+  "S240": {
+    "titulo": "Busca por Pietro, filho de Ferdinando Ciardi, no índice de batismos de Prato",
+    "arquivo": "Archivio di Stato di Prato · Comune e Comunità di Prato",
+    "categoria": "Índice primário de batismos",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36059741/wWdODWn",
+    "paroquia": "Batistério de Prato",
+    "cota": "Maschi 1768–1808, segnatura 2973, letra C, fólios 20–22v, imagens 40–45",
+    "evidencia": "Pietro, filho de Ferdinando, não identificado no trecho de 1768 a 1772.",
+    "nota": "A cópia mostra a abertura da letra C, no fólio 20. A consulta foi limitada ao trecho indicado. O batismo pode estar em outro ano ou em um livro paroquial local.",
+    "copia": "assets/documentos/S240.jpg",
+    "imagem": "assets/documentos/S240.jpg"
   }
 };
