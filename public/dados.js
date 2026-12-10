@@ -31,22 +31,73 @@ const pessoas = {
   "maria-recidivi": {
     nome: "Maria Recidivi", data: "c. 1880–1882", lugar: "Castiglione di Garfagnana",
     pais: ["domenico", "rosa-recidivi"], relacionados: ["ostilio"],
-    resumo: "O casamento em Sacramento informa que Maria era natural de Castiglione e filha de Domenico Recidivi e Rosa.",
+    resumo: "O casamento em Sacramento informa que Maria era natural de Castiglione e filha de Domenico Recidivi e Rosa. Os óbitos italianos identificam o casal como Domenico Recidivi e Rosa Pioli.",
     ressalva: "A ligação com o grupo Recidivi matriculado no Brasil em 1896 segue em pesquisa. Isola é uma pista para localizar o nascimento.",
-    fontes: ["S01", "S16", "S04", "S46", "S64"],
+    fontes: ["S01", "S16", "S241", "S242", "S04", "S46", "S64"],
   },
   domenico: {
-    nome: "Domenico Recidivi", lugar: "Garfagnana, Toscana",
+    nome: "Domenico Recidivi", data: "c. 1859–1860 · † 1918", lugar: "Pisa e Isola, Toscana",
     relacionados: ["rosa-recidivi", "maria-recidivi"],
-    resumo: "Identificado como pai de Maria Recidivi no casamento de 1899. O prenome também aparece como Domingos em fontes brasileiras.",
-    ressalva: "A confirmação da identidade no registro de imigração depende de documentação adicional do grupo familiar.",
-    fontes: ["S16", "S04", "S61"],
+    resumo: "Pai de Maria Recidivi no casamento de 1899. Seu óbito registra que nasceu em Pisa, veio do hospital da cidade e morreu em Isola, aos 58 anos, em 22 de fevereiro de 1918.",
+    fatos: ["Era viúvo de Rosa Pioli. O óbito de Rosa em 1917 também identifica Domenico como seu marido."],
+    ressalva: "O assento o descreve como filho de pais desconhecidos. O nascimento, o batismo e o eventual registro no hospital seguem em pesquisa.",
+    fontes: ["S241", "S242", "S16", "S04", "S250", "S251", "S252"],
   },
   "rosa-recidivi": {
-    nome: "Rosa", relacionados: ["domenico", "maria-recidivi"],
-    resumo: "O assento do casamento de Maria Recidivi, de 1899, identifica a mãe pelo prenome Rosa.",
-    ressalva: "O sobrenome de solteira continua em aberto. Pioli é uma pista ainda sem confirmação.",
-    fontes: ["S16", "S04", "S51", "S61"],
+    nome: "Rosa Pioli", data: "02 ago. 1858 · † 1917", lugar: "Cerageto e Isola, Castiglione di Garfagnana",
+    pais: ["pasquale-pioli", "chiara-pioli"], relacionados: ["domenico", "maria-recidivi"],
+    resumo: "Filha de Pasquale Pioli e Chiara Pioli. Nasceu em Cerageto em 2 de agosto de 1858, foi batizada no dia 3 e morreu em Isola em 15 de outubro de 1917.",
+    fatos: ["Seu óbito registra os dois pais e o marido, Domenico Recidivi. O assento de nascimento de 1858 traz o mesmo casal de pais."],
+    ressalva: "O óbito informa 58 anos. Pelo nascimento, Rosa tinha 59. A Maria Rosa Pioli nascida em 1859 era filha de Marco, morreu em 1861 e foi descartada desta linhagem.",
+    fontes: ["S242", "S243", "S16", "S241", "S244", "S245", "S04"],
+  },
+  "pasquale-pioli": {
+    nome: "Pasquale Pioli", data: "c. 1832–1833", lugar: "Cerageto, Castiglione di Garfagnana",
+    pais: ["domenico-pioli", "giusta-pioli"], relacionados: ["chiara-pioli"],
+    resumo: "Filho de Domenico Pioli e Giusta Pioli. Era lavrador e tinha 21 anos quando se casou com Chiara Pioli em Cerageto, em 26 de fevereiro de 1854.",
+    fatos: ["Declarou o nascimento de Rosa em 1858. Já era falecido quando a filha morreu, em 1917."],
+    fontes: ["S246", "S247", "S249", "S243", "S242"],
+  },
+  "chiara-pioli": {
+    nome: "Chiara Pioli", data: "c. 1830–1831", lugar: "San Pietro, Castiglione di Garfagnana",
+    pais: ["iacopo-pioli", "luisa-amborini"], relacionados: ["pasquale-pioli"],
+    resumo: "Filha de Iacopo Pioli e Luisa Amborini. Morava em Cavia, na área de San Pietro, e tinha 23 anos quando se casou com Pasquale Pioli em Cerageto, em 26 de fevereiro de 1854.",
+    fatos: ["O nascimento e o óbito de Rosa registram Chiara como mãe. Já era falecida em outubro de 1917."],
+    fontes: ["S246", "S247", "S249", "S243", "S242"],
+  },
+  "domenico-pioli": {
+    nome: "Domenico Pioli", lugar: "Cerageto, Castiglione di Garfagnana",
+    relacionados: ["giusta-pioli"],
+    resumo: "Pai de Pasquale Pioli. A declaração matrimonial do filho e o nascimento da neta Rosa registram seu prenome.",
+    fontes: ["S246", "S247", "S243"],
+  },
+  "giusta-pioli": {
+    nome: "Giusta Pioli", pais: ["sebastiano-pioli"], relacionados: ["domenico-pioli"],
+    resumo: "Mãe de Pasquale Pioli, filha do falecido Sebastiano. Já havia morrido em fevereiro de 1854. A certidão da cerimônia também a chama de Giustina.",
+    fatos: ["A declaração matrimonial menciona a certidão de óbito de Giusta entre os anexos."],
+    fontes: ["S246", "S247"],
+  },
+  "iacopo-pioli": {
+    nome: "Iacopo Pioli", lugar: "Castiglione di Garfagnana",
+    relacionados: ["luisa-amborini"],
+    resumo: "Pai de Chiara Pioli, identificado na declaração e na certidão do casamento dela em 1854.",
+    fontes: ["S246", "S247"],
+  },
+  "luisa-amborini": {
+    nome: "Luisa Amborini", lugar: "Montignoso, Toscana",
+    pais: ["pietro-amborini"], relacionados: ["iacopo-pioli"],
+    resumo: "Mãe de Chiara Pioli. A declaração matrimonial da filha informa que Luisa era natural de Montignoso e filha do falecido Pietro. A certidão da cerimônia confirma o nome de Luisa.",
+    fontes: ["S246", "S247"],
+  },
+  "sebastiano-pioli": {
+    nome: "Sebastiano",
+    resumo: "Pai de Giusta Pioli. A declaração matrimonial do neto Pasquale registra que Sebastiano já havia falecido em fevereiro de 1854.",
+    fontes: ["S246"],
+  },
+  "pietro-amborini": {
+    nome: "Pietro",
+    resumo: "Pai de Luisa Amborini e avô materno de Chiara Pioli. A declaração matrimonial de Chiara registra que já havia falecido em fevereiro de 1854.",
+    fontes: ["S246"],
   },
   isaia: {
     nome: "Isaia Cerchi", data: "c. 1824–1825", lugar: "Usella, Cantagallo",
@@ -272,16 +323,73 @@ const pessoas = {
 };
 
 const linhasDePesquisa = [
+  { lugar: "Cerageto · Castiglione · Montignoso", titulo: "Os antepassados de Pasquale e Chiara Pioli", texto: "O casamento de 1854 identifica os pais dos dois noivos e registra os prenomes Sebastiano e Pietro na geração anterior. A certidão paroquial está entre os anexos. Buscar os comprovantes de nascimento e o óbito de Giusta citados na declaração, além dos livros de Cerageto, San Pietro e Montignoso.", pessoa: "chiara-pioli", fonte: "S246" },
+  { lugar: "Pisa · Toscana", titulo: "O nascimento de Domenico Recidivi", texto: "O óbito indica Pisa, seu hospital e pais desconhecidos. Buscar nos registros de nascimento e batismo de 1859–1860 e nos fundos hospitalares. O casamento com Rosa Pioli também pode ter um comprovante de nascimento entre os anexos.", pessoa: "domenico", fonte: "S250" },
   { lugar: "Candeglia · Pistoia", titulo: "Os pais de Benedetto Cerchi e Stella", texto: "Buscar o casamento de Benedetto e Stella no livro de San Pietro in Candeglia, a partir de 1748 e até por volta de 1794, quando Pietro teria nascido. A mesma série pode revelar os pais de Bartolomeo Trinci e Celeste Bucciantini.", pessoa: "benedetto-cerchi", fonte: "S209" },
   { lugar: "San Salvatore a Vaiano", titulo: "As famílias Ciardi e Falcini no século XVIII", texto: "O inventário localiza o levantamento dos domicílios de 1772 a 1794. Procurar Pietro Ciardi e Teresa Falcini nos domicílios dos pais para localizar possíveis avós e identificar as paróquias de origem.", pessoa: "ferdinando", fonte: "S237" },
   { lugar: "Santi Vito e Modesto a Sofignano", titulo: "O casamento de Pietro Ciardi e Teresa Falcini", texto: "O catálogo identifica o livro de 1781 a 1807. Procurar o casal na década de 1790 e cruzar os dados dos pais com os domicílios de Vaiano e os óbitos de Sofignano.", pessoa: "teresa-falcini", fonte: "S238" },
   { lugar: "Borgo a Mozzano · Usella", titulo: "O óbito de Pietro Cerchi", texto: "Os proclamas de Assunta associam o domicílio de seus pais a Borgo a Mozzano. A busca segue nas duplicatas paroquiais de Lucca, no índice civil local de 1866 e nos anos de Cantagallo que ainda faltam.", pessoa: "pietro-cerchi", fonte: "S59" },
   { lugar: "San Lorenzo a Usella · Cantagallo", titulo: "O nascimento de Isaia", texto: "O livro paroquial de batismos cobre 1825 e tem índice. A entrada de Benedetto pode esclarecer se os dois prenomes eram usados pela mesma pessoa.", pessoa: "isaia", fonte: "S220" },
   { lugar: "Vaiano · Sofignano", titulo: "O batismo de Benedetto Ciardi", texto: "Usar os pais identificados no casamento de 1823 para procurar o batismo por volta de 1799 nos livros paroquiais disponíveis.", pessoa: "benedetto-ciardi", fonte: "S211" },
-  { lugar: "Castiglione di Garfagnana", titulo: "O ramo Recidivi", texto: "Procurar os batismos de filhos de Domenico e Rosa nas paróquias de Castiglione para confirmar o domicílio e descobrir o sobrenome de Rosa.", pessoa: "maria-recidivi", fonte: "S61" },
 ];
 
 const notasDeFonte = {
+  S42: {
+    texto: "A entrada de Rosa está na imagem 66, na seção P. A imagem 38 contém o ato nº 78, que fornece os nomes dos pais e a data de nascimento.",
+    registros: ["S243", "S244"],
+  },
+  S43: {
+    texto: "Procure o ato nº 36 no meio da imagem 17. O índice anual, na imagem 56, traz «Pioli Maria Rosa», filha de Marco. O óbito dela em 1861 está em S245.",
+    registros: ["S245", "S243"],
+  },
+  S241: {
+    texto: "Na parte inferior da página esquerda, procure o ato nº 14. A margem traz o nome de Domenico e a expressão «d’ignoti». No corpo, Isola é o local do óbito, Pisa é o do nascimento e Pioli é o sobrenome de Rosa.",
+    registros: ["S242", "S16", "S250", "S251", "S252"],
+  },
+  S242: {
+    texto: "Na parte inferior da página direita, procure o ato nº 32. As últimas linhas antes dos nomes das testemunhas trazem Pasquale, Chiara Pioli e «coniugata con Recidivi Domenico». O índice do FamilySearch atribui outro cônjuge. A imagem original identifica Domenico.",
+    registros: ["S241", "S243", "S244"],
+  },
+  S243: {
+    texto: "Procure o ato nº 78 na metade inferior da imagem 38. No trecho que começa com «Comune di Castiglione Parrocchia di Cerageto», aparecem Pasquale, filho de Domenico, a esposa Chiara Pioli e o nascimento de Rosa em 2 de agosto. O índice anual aponta para o nº 80, que pertence a outro nascimento. O assento de Rosa é o nº 78.",
+    registros: ["S242", "S244", "S246", "S247"],
+  },
+  S244: {
+    texto: "Na imagem 66, procure «Pioli Rosa» com «Pasquale» na coluna de paternidade, logo acima de «Pioli Giovanni». O número 80 da linha está trocado. A filiação e a data foram lidas no assento nº 78.",
+    registros: ["S243"],
+  },
+  S245: {
+    texto: "No meio da imagem 38, o ato nº 71 registra Rosa Pioli, filha de Marco, com dois anos e seis meses. Morreu em 21 de setembro de 1861. A combinação de pai, idade e localidade identifica a criança do nascimento de 1859 e exclui essa ligação com a esposa de Domenico Recidivi.",
+    registros: ["S43", "S242", "S243"],
+  },
+  S246: {
+    texto: "Procure a parte inferior da imagem 6, ato nº 5, datado de 25 de fevereiro. Nas linhas iniciais aparecem Pasquale, Domenico, Giusta e Sebastiano. Logo abaixo aparecem Chiara, Iacopo, Luisa Amborini e Pietro. O texto menciona os comprovantes de nascimento dos noivos e de óbito de Giusta anexados ao ato.",
+    registros: ["S247", "S248", "S249", "S243"],
+  },
+  S247: {
+    texto: "Na parte inferior da imagem 8, o ato nº 8 transcreve o certificado do casamento celebrado em Cerageto em 26 de fevereiro de 1854. A filiação dos noivos reaparece nas últimas linhas e o sobrenome de Luisa continua no topo da imagem 9.",
+    registros: ["S246", "S248", "S249", "S243"],
+  },
+  S248: {
+    texto: "Na imagem 8, procure o primeiro casal com sobrenome Pioli na seção da letra P. A linha remete à declaração nº 5 e à transcrição nº 8 de 1854.",
+    registros: ["S246", "S247"],
+  },
+  S249: {
+    texto: "Na imagem 8, leia primeiro a metade superior para identificar os noivos e os pais. A última linha do texto antes das assinaturas registra 26 de fevereiro de 1854, em Cerageto. O verso, na imagem 9, identifica a peça como ato nº 8.",
+    registros: ["S246", "S247", "S248"],
+  },
+  S250: {
+    texto: "A série descreve crianças recebidas em hospitais da Toscana, inclusive Pisa. As caixas 11802–11809 incluem devoluções às famílias até 1860. Os conjuntos de crianças acolhidas e não devolvidas descritos na ficha vão somente até 1855. A presença de Domenico no acervo ainda está em pesquisa.",
+    registros: ["S241", "S251", "S252"],
+  },
+  S252: {
+    texto: "Os dois livros trazem extratos mensais da igreja primacial de Pisa. As capas e páginas de amostra foram conferidas. A busca nominal de Domenico ainda precisa cobrir os registros na janela de 1859–1860.",
+    registros: ["S241", "S250", "S251"],
+    volumes: [
+      ["Pisa, nascimentos de 1859", "https://antenati.cultura.gov.it/ark:/12657/an_ua36240484"],
+      ["Pisa, nascimentos de 1860", "https://antenati.cultura.gov.it/ark:/12657/an_ua36240725"],
+    ],
+  },
   S237: {
     texto: "Procurar Ferdinando Ciardi com Alessandra e o filho Pietro, nascido por volta de 1768. Procurar também Giuseppe Falcini com Felice Pelagatti e a filha Teresa, nascida por volta de 1775. Cruzar idade, parentesco e domicílio antes de ligar qualquer nome novo à árvore.",
     registros: ["S190", "S191", "S238"],

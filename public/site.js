@@ -51,8 +51,7 @@ function personCard(id, isRoot = false, diagram = false) {
   const name = diagram && person.nomeNoDiagrama ? person.nomeNoDiagrama : person.nome;
   card.append(el("strong", "", name));
   if (name !== person.nome) card.title = person.nome;
-  const label = [person.data, person.nome === "Rosa" ? "Mãe de Maria Recidivi" : ""].filter(Boolean).join(" · ");
-  if (label) card.append(el("small", "", label));
+  if (person.data) card.append(el("small", "", person.data));
   return card;
 }
 
@@ -207,8 +206,7 @@ function relatedGroup(title, ids) {
   if (!ids.length) return fragment;
   const links = el("div", "related-people");
   for (const id of ids) {
-    const name = id === "rosa-recidivi" ? "Rosa (ramo Recidivi)" : pessoas[id].nome;
-    links.append(button(name, "", "pessoa", id));
+    links.append(button(pessoas[id].nome, "", "pessoa", id));
   }
   fragment.append(el("h3", "detail-subtitle", title), links);
   return fragment;

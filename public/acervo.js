@@ -335,20 +335,23 @@ const acervo = {
     "nota": "Índice anual examinado; Rosa Pioli não localizada"
   },
   "S42": {
-    "titulo": "Teste de Rosa Pioli",
-    "arquivo": "Antenati — Castiglione nascimentos 1858",
+    "titulo": "Livro de nascimentos de Castiglione de 1858",
+    "arquivo": "Archivio di Stato di Massa · Portale Antenati",
     "categoria": "Registro civil oficial",
     "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852813/",
-    "evidencia": "Negativa/inconclusiva",
-    "nota": "Índice anual examinado; Rosa Pioli não localizada"
+    "evidencia": "O ato nº 78 documenta Rosa Pioli",
+    "nota": "A revisão da letra P localizou Rosa, filha de Pasquale. O índice dá um número de ato incorreto. Consulte S243 e S244."
   },
   "S43": {
-    "titulo": "Teste de Rosa Pioli",
-    "arquivo": "Antenati — Castiglione nascimentos 1859",
-    "categoria": "Registro civil oficial",
+    "titulo": "Nascimento de Maria Rosa Pioli, filha de Marco (1859)",
+    "arquivo": "Archivio di Stato di Massa · Portale Antenati",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852814/5YmOqKB",
     "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852814/",
-    "evidencia": "Negativa/inconclusiva",
-    "nota": "Índice anual examinado; Rosa Pioli não localizada"
+    "paroquia": "San Pietro, Castiglione di Garfagnana",
+    "cota": "Nati 1859, registro 14.2, ato nº 36, imagem 17",
+    "evidencia": "Registro de uma homônima, excluída pelo óbito de 1861",
+    "nota": "Nasceu em 4 de abril de 1859 e foi registrada no dia 11. Era filha de Marco Pioli. A ligação com a esposa de Domenico Recidivi foi descartada."
   },
   "S44": {
     "titulo": "Localização do índice decenal de Borgo a Mozzano 1866–1875",
@@ -2048,5 +2051,123 @@ const acervo = {
     "nota": "A cópia mostra a abertura da letra C, no fólio 20. A consulta foi limitada ao trecho indicado. O batismo pode estar em outro ano ou em um livro paroquial local.",
     "copia": "assets/documentos/S240.jpg",
     "imagem": "assets/documentos/S240.jpg"
+  },
+  "S241": {
+    "titulo": "Óbito de Domenico Recidivi, em Isola (1918)",
+    "arquivo": "Tribunale di Lucca · FamilySearch",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDX-XSV5-B?cc=2043811&lang=pt",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:XQRT-3LP2?lang=pt",
+    "paroquia": "Isola, Castiglione di Garfagnana",
+    "cota": "Morti 1918, parte I, ato nº 14, imagem 1024 do DGS 007977887",
+    "evidencia": "Nascimento em Pisa, pais desconhecidos e viuvez de Rosa Pioli",
+    "nota": "Morreu em 22 de fevereiro de 1918, aos 58 anos. O registro de 23 de fevereiro menciona o hospital de Pisa e traz «d’ignoti» na margem. O índice troca Pioli por Poli e o local de nascimento pelo local do óbito."
+  },
+  "S242": {
+    "titulo": "Óbito de Rosa Pioli, esposa de Domenico Recidivi (1917)",
+    "arquivo": "Tribunale di Lucca · FamilySearch",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDX-XSVL-F?cc=2043811&lang=pt",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:XQRT-MTJS?lang=pt",
+    "paroquia": "Isola, Castiglione di Garfagnana",
+    "cota": "Morti 1917, parte I, ato nº 32, página 17, quadro 1003",
+    "evidencia": "Vínculo direto com Domenico Recidivi e filiação a Pasquale e Chiara Pioli",
+    "nota": "Rosa morreu em 15 de outubro de 1917. O assento de 16 de outubro traz os pais como falecidos e registra que Rosa era casada com Domenico Recidivi."
+  },
+  "S243": {
+    "titulo": "Nascimento e batismo de Rosa Pioli, filha de Pasquale e Chiara (1858)",
+    "arquivo": "Archivio di Stato di Massa · Portale Antenati",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852813/0nlBJgr",
+    "continuacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852813/LokBjMm",
+    "paroquia": "Cerageto, Castiglione di Garfagnana",
+    "cota": "Nati 1858, registro 14.1, ato municipal nº 78, ato de Cerageto nº 6, imagens 38–39",
+    "evidencia": "Nascimento em 2 de agosto, batismo em 3 de agosto e filiação",
+    "nota": "O registro paroquial transcrito em 18 de agosto informa o nascimento em casa, em Cerageto, e nomeia Pasquale, filho de Domenico, e a esposa Chiara Pioli."
+  },
+  "S244": {
+    "titulo": "Entrada de Rosa Pioli no índice de nascimentos de 1858",
+    "arquivo": "Archivio di Stato di Massa · Portale Antenati",
+    "categoria": "Índice primário de nascimentos",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852813/LDq9KPO",
+    "cota": "Nati 1858, registro 14.1, imagem 66, letra P",
+    "evidencia": "Nome de Rosa e do pai Pasquale",
+    "nota": "O índice cita 13 de agosto e o nº 80. O registro paroquial transcrito no ato nº 78 informa o nascimento no dia 2."
+  },
+  "S245": {
+    "titulo": "Óbito de Rosa Pioli, filha de Marco, aos dois anos (1861)",
+    "arquivo": "Archivio di Stato di Massa · Portale Antenati",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852917/wEPl8Bd",
+    "paroquia": "San Pietro, Castiglione di Garfagnana",
+    "cota": "Morti 1861, registro 17.4, ato nº 71, imagem 38",
+    "evidencia": "Exclui a criança nascida em 1859 da linhagem Recidivi",
+    "nota": "O ato de 23 de setembro registra que Rosa, filha de Marco, morreu em Isola no dia 21, aos dois anos e seis meses."
+  },
+  "S246": {
+    "titulo": "Declaração matrimonial de Pasquale e Chiara Pioli (1854)",
+    "arquivo": "Archivio di Stato di Massa · Portale Antenati",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852866/5BxkNqM",
+    "paroquia": "Cerageto e San Pietro, Castiglione di Garfagnana",
+    "cota": "Matrimoni 1854, registro 15.4, ato nº 5 de 25 de fevereiro, imagem 6",
+    "evidencia": "Nomeia os pais dos noivos e os pais de Giusta e Luisa",
+    "nota": "Pasquale, de 21 anos, era filho de Domenico e da falecida Giusta Pioli, filha do falecido Sebastiano. Chiara, de 23, era filha de Iacopo Pioli e de Luisa Amborini, natural de Montignoso e filha do falecido Pietro."
+  },
+  "S247": {
+    "titulo": "Transcrição do casamento de Pasquale e Chiara Pioli (1854)",
+    "arquivo": "Archivio di Stato di Massa · Portale Antenati",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852866/wjyB6vJ",
+    "continuacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852866/wQmRbyJ",
+    "paroquia": "Cerageto, Castiglione di Garfagnana",
+    "cota": "Matrimoni 1854, registro 15.4, ato nº 8 de 4 de março, imagens 8–9",
+    "evidencia": "Casamento em 26 de fevereiro e filiação dos noivos",
+    "nota": "A cerimônia foi celebrada em Cerageto. O certificado chama a mãe de Pasquale de Giustina Pioli. A declaração e o início do ato nº 8 registram Giusta."
+  },
+  "S248": {
+    "titulo": "Índice decenal do casamento de Pasquale e Chiara Pioli",
+    "arquivo": "Archivio di Stato di Massa · Portale Antenati",
+    "categoria": "Índice primário de casamentos",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852863/w1eVo2r",
+    "cota": "Matrimoni 1852–1862, registro 15.1, imagem 8, letra P",
+    "evidencia": "Remete aos atos nº 5 e nº 8 de 1854"
+  },
+  "S249": {
+    "titulo": "Certidão paroquial do casamento de Pasquale e Chiara Pioli",
+    "arquivo": "Archivio di Stato di Massa · Portale Antenati",
+    "categoria": "Registro paroquial primário",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852776/5gmBeXp",
+    "continuacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua35852776/LqEBR6P",
+    "paroquia": "Cerageto e Santi Pietro e Paolo, Castiglione di Garfagnana",
+    "cota": "Matrimoni, allegati 1854, registro 24.3, imagens 8–9",
+    "evidencia": "Original da certidão anexada ao ato civil nº 8",
+    "nota": "Confirma a cerimônia em Cerageto em 26 de fevereiro de 1854, as idades dos noivos e o nome de seus pais. Informa que Chiara nasceu em Cavia, na área da paróquia de San Pietro."
+  },
+  "S250": {
+    "titulo": "Registros de crianças acolhidas em hospitais toscanos (1846–1860)",
+    "arquivo": "SIAS · Archivio di Stato di Firenze",
+    "categoria": "Inventário arquivístico oficial",
+    "url": "https://sias-archivi.cultura.gov.it/cgi-bin/pagina.pl?ApriNodo=1&Chiave=510264&ChiaveAlbero=510242&ChiaveRadice=510225&RicPag=2&RicProgetto=as-firenze&RicSez=complessi&RicTipoScheda=ca&RicVM=indice&TipoPag=comparc",
+    "cota": "Stato civile di Toscana, Gettatelli ed esposti, unidades 11802–11809",
+    "evidencia": "Inclui documentação sobre crianças acolhidas em Pisa. Assento de Domenico por localizar."
+  },
+  "S251": {
+    "titulo": "Fundo dos hospitais reunidos de Santa Chiara, Pisa",
+    "arquivo": "SIUSA · Archivio di Stato di Pisa",
+    "categoria": "Inventário arquivístico oficial",
+    "url": "https://siusa-archivi.cultura.gov.it/cgi-bin/siusa/pagina.pl?Chiave=246487&TipoPag=comparc",
+    "cota": "Spedali Riuniti di Santa Chiara di Pisa",
+    "evidencia": "Catálogo dos fundos hospitalares, incluindo o Ospedale dei Trovatelli",
+    "nota": "O catálogo informa que parte dos documentos do Ospedale dei Trovatelli tem caráter administrativo. A ficha de Domenico não foi localizada."
+  },
+  "S252": {
+    "titulo": "Livros de nascimento de Pisa de 1859 e 1860",
+    "arquivo": "Archivio di Stato di Firenze · Portale Antenati",
+    "categoria": "Registro civil oficial",
+    "url": "https://archiviodistatofirenze.cultura.gov.it/statocivile/percorsi_nomi.html",
+    "paroquia": "Igreja primacial de Pisa",
+    "cota": "Stato civile preunitario, Nati 1859 e 1860, município de Pisa",
+    "evidencia": "Volumes localizados. Busca nominal em andamento."
   }
 };
