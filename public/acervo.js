@@ -1827,5 +1827,103 @@ const acervo = {
     "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36224051/w9AJMal",
     "cota": "Segnatura 173, fólio 157, imagem 1",
     "nota": "Na página direita, a capa traz 1831 e um total de 183 nascimentos. A imagem 10 atribui esse total a 1832."
+  },
+  "S218": {
+    "titulo": "Nascimento e batismo de Giovanni Cerchi em Usella",
+    "arquivo": "Archivio di Stato di Firenze · Stato civile preunitario · Cantagallo, Nati 1822",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36239813/w1MDAjB",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "Segnatura 48, fólio 180, imagem 7, progressivo 157",
+    "evidencia": "Nascimento, batismo e filiação documentados",
+    "nota": "19 de novembro de 1822. Filho de Pietro Cerchi e Sara Trinci."
+  },
+  "S219": {
+    "titulo": "Óbito de Giovanni Cerchi em Usella",
+    "arquivo": "Archivio di Stato di Firenze · Stato civile preunitario · Cantagallo, Morti 1822",
+    "categoria": "Registro civil primário",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36216890/5B46VXM",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "Segnatura 41, fólio 93, imagem 5, progressivo 94, ato paroquial 58",
+    "evidencia": "Óbito e filiação documentados",
+    "nota": "19 de novembro de 1822. O assento registra três horas de vida."
+  },
+  "S220": {
+    "titulo": "Livro de batismos de Usella de 1812 a 1850",
+    "arquivo": "BeWeB · Archivio storico diocesano di Prato",
+    "categoria": "Catálogo paroquial",
+    "url": "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/4868.html",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "BeWeB, unidade 4868",
+    "nota": "A ficha descreve o livro e seu índice nominal. O batismo paroquial de Benedetto e o nascimento de Emilia ainda precisam ser localizados."
+  },
+  "S221": {
+    "titulo": "Levantamento paroquial dos domicílios de Usella de 1829 a 1830",
+    "arquivo": "BeWeB · Archivio storico diocesano di Prato",
+    "categoria": "Catálogo paroquial",
+    "url": "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/4914.html",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "BeWeB, unidade 4914, Stato delle Anime",
+    "nota": "O catálogo identifica o livro pelo título original, datado de 1829, e indica cobertura até 1830."
+  },
+  "S222": {
+    "titulo": "Busca pelos óbitos de Carolina e Benedetto Cerchi",
+    "arquivo": "Pesquisa própria · Cantagallo, Morti 1822–1831",
+    "categoria": "Log de pesquisa",
+    "evidencia": "Inconclusiva para os dois óbitos procurados",
+    "nota": "A busca encontrou o óbito de Giovanni, filho de Pietro e Sara, em 1822."
+  },
+  "S223": {
+    "titulo": "Livro de óbitos de Usella de 1812 a 1849",
+    "arquivo": "BeWeB · Archivio storico diocesano di Prato",
+    "categoria": "Catálogo paroquial",
+    "url": "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/4906.html",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "BeWeB, unidade 4906",
+    "nota": "O livro abrange os primeiros anos de vida de Carolina e Benedetto e o período posterior ao censo até 22 de dezembro de 1849 para a busca do óbito de Pietro."
+  },
+  "S224": {
+    "titulo": "Livro de óbitos de Usella de 1850 a 1871",
+    "arquivo": "BeWeB · Archivio storico diocesano di Prato",
+    "categoria": "Catálogo paroquial",
+    "url": "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/4907.html",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "BeWeB, unidade 4907",
+    "nota": "O livro abrange o restante da janela de busca do óbito de Pietro depois de 1849. A ficha identifica o manuscrito."
+  },
+  "S225": {
+    "titulo": "Livro de casamentos de Usella de 1812 a 1870",
+    "arquivo": "BeWeB · Archivio storico diocesano di Prato",
+    "categoria": "Catálogo paroquial",
+    "url": "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/4880.html",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "BeWeB, unidade 4880",
+    "nota": "A ficha identifica o livro e seu índice. A entrada de 1855 está documentada no resumo civil em S171."
+  },
+  "S226": {
+    "titulo": "Levantamento paroquial dos domicílios de Usella de 1817 a 1833",
+    "arquivo": "BeWeB · Archivio storico diocesano di Prato",
+    "categoria": "Catálogo paroquial",
+    "url": "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/4913.html",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "BeWeB, unidade 4913, Stato delle Anime",
+    "nota": "O intervalo abrange a primeira presença documentada da família em Usella, em 1822. A ficha identifica o manuscrito."
+  },
+  "S227": {
+    "titulo": "Duplicado do livro de nascimentos de Usella de 1818 a 1838",
+    "arquivo": "BeWeB · Archivio storico diocesano di Prato",
+    "categoria": "Catálogo paroquial",
+    "url": "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/4872.html",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "BeWeB, unidade 4872",
+    "nota": "A ficha identifica um registro que cobre a busca pelos filhos de Pietro e Sara."
+  },
+  "S228": {
+    "titulo": "Levantamentos paroquiais dos domicílios de Usella depois de 1841",
+    "arquivo": "BeWeB · Archivio storico diocesano di Prato",
+    "categoria": "Catálogo paroquial",
+    "paroquia": "San Lorenzo a Usella, Cantagallo",
+    "cota": "BeWeB, unidades 4916–4918, Stati d'anime",
+    "nota": "As fichas descrevem os manuscritos. As entradas da família ainda precisam ser consultadas."
   }
 };
