@@ -138,6 +138,20 @@ body:has(dialog[open]) { overflow: hidden; }
 button[data-ancestral] { margin-top: 1rem; }
 .document-image { display: block; margin: .85rem 0; border: 1px solid var(--border); border-radius: 7px; background: var(--green); overflow: hidden; }
 .document-image img { width: 100%; max-height: 440px; object-fit: contain; }
+.excerpt { margin: .7rem 0; border: 1px solid var(--border); border-radius: 8px; padding: .7rem .85rem; background: var(--white); }
+.excerpt-heading { margin: 0 0 .45rem; font-size: 1rem; }
+.excerpt-scroll { overflow: auto; background: #eeeadc; border: 1px solid var(--border); border-radius: 4px; }
+.excerpt-crop { position: relative; overflow: hidden; width: 100%; }
+.excerpt-crop img { position: absolute; max-width: none; height: auto; filter: contrast(1.2); }
+.excerpt-scroll.enlarged .excerpt-crop { width: max(160%, 620px); }
+.excerpt figcaption { display: block; font-size: 1rem; margin: .55rem 0 .2rem; }
+.excerpt .text-button { min-height: 32px; font-size: .9rem; }
+.document-page { margin: 1rem 0 0; padding: .65rem .85rem; background: var(--green); border: 1px solid var(--border); border-radius: 7px; }
+.document-page summary { color: var(--accent); font-weight: 650; cursor: pointer; }
+.marked-page { position: relative; margin-top: .85rem; }
+.marked-page img { width: 100%; height: auto; }
+.page-marker { position: absolute; border: 2px solid #bb4c18; background: #ffd63b49; outline: 1px solid #fff4d5; }
+.page-marker span { position: absolute; bottom: 100%; left: -2px; padding: 0 .32rem; background: #94370f; color: white; font-size: .8rem; font-weight: 700; line-height: 1.25; }
 .document-meta { display: grid; grid-template-columns: max-content 1fr; gap: .35rem .85rem; }
 .document-meta dt { font-weight: 650; }
 .document-meta dd { margin: 0; color: var(--muted); }

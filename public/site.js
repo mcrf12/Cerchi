@@ -250,6 +250,77 @@ function personDetail(id) {
   }
 }
 
+function manuscriptImage(source, alt) {
+  const image = el("img");
+  image.src = source.imagem;
+  image.alt = alt;
+  return image;
+}
+
+function excerpt(source, part, number) {
+  const [left, top, right, bottom] = part.area;
+  const width = right - left;
+  const height = bottom - top;
+  const heading = el("h4", "excerpt-heading", `${number}. ${part.rotulo}`);
+  const image = manuscriptImage(source, part.rotulo);
+  const crop = el("div", "excerpt-crop");
+  const imageArea = el("div", "excerpt-scroll");
+  const zoom = button("Ampliar trecho", "text-button");
+  zoom.setAttribute("aria-expanded", "false");
+  zoom.addEventListener("click", () => {
+    const enlarged = zoom.getAttribute("aria-expanded") === "true";
+    imageArea.classList.toggle("enlarged", !enlarged);
+    imageArea.tabIndex = enlarged ? -1 : 0;
+    imageArea.scrollLeft = 0;
+    zoom.setAttribute("aria-expanded", String(!enlarged));
+    zoom.textContent = enlarged ? "Ampliar trecho" : "Reduzir trecho";
+  });
+  function sizeCrop() {
+    if (!image.naturalWidth) return;
+    crop.style.aspectRatio = (image.naturalWidth * width) / (image.naturalHeight * height);
+    image.style.width = 10000 / width + "%";
+    image.style.left = -100 * left / width + "%";
+    image.style.top = -100 * top / height + "%";
+  }
+  image.addEventListener("load", sizeCrop, { once: true });
+  sizeCrop();
+  crop.append(image);
+  imageArea.append(crop);
+  const figure = el("figure", "excerpt");
+  figure.append(heading, imageArea, el("figcaption", "", part.leitura), zoom);
+  return figure;
+}
+
+function documentPreview(source, parts) {
+  if (!parts.length) {
+    const preview = externalLink("", source.imagem, "document-image");
+    preview.append(manuscriptImage(source, "Digitalização do registro: " + source.titulo));
+    return preview;
+  }
+  const block = el("section", "document-reader");
+  block.append(el("h3", "detail-subtitle", "Trechos do registro"));
+  for (const [index, part] of parts.entries()) block.append(excerpt(source, part, index + 1));
+
+  const page = el("details", "document-page");
+  page.append(el("summary", "", "Ver localização na página inteira"));
+  const markedPage = el("div", "marked-page");
+  markedPage.append(manuscriptImage(source, "Página inteira com a localização numerada dos trechos."));
+  for (const [index, part] of parts.entries()) {
+    const [left, top, right, bottom] = part.area;
+    const marker = el("span", "page-marker");
+    marker.append(el("span", "", String(index + 1)));
+    marker.style.left = left + "%";
+    marker.style.top = top + "%";
+    marker.style.width = right - left + "%";
+    marker.style.height = bottom - top + "%";
+    marker.setAttribute("aria-hidden", "true");
+    markedPage.append(marker);
+  }
+  page.append(markedPage);
+  block.append(page);
+  return block;
+}
+
 function sourceDetail(id) {
   const source = acervo[id];
   detailTitle(source.titulo, source.categoria);
@@ -265,14 +336,7 @@ function sourceDetail(id) {
   if (source.nota) detail.append(el("p", "", source.nota));
   const note = notasDeFonte[id];
   if (note) detail.append(el("p", "", note.texto));
-  if (source.imagem) {
-    const preview = externalLink("", source.imagem, "document-image");
-    const image = el("img");
-    image.src = source.imagem;
-    image.alt = "Digitalização do registro: " + source.titulo;
-    preview.append(image);
-    detail.append(preview);
-  }
+  if (source.imagem) detail.append(documentPreview(source, trechosDosDocumentos[id] || []));
   const links = el("div", "document-actions");
   if (source.copia) links.append(externalLink("Abrir cópia integral", source.copia, "button secondary"));
   if (source.url) links.append(externalLink("Consultar origem", source.url, "button primary"));
