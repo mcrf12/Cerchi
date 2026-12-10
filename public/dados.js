@@ -67,9 +67,9 @@ const pessoas = {
     nome: "Pietro Cerchi", data: "c. 1794", lugar: "Candeglia e Usella, Toscana",
     pais: ["benedetto-cerchi", "stella"], relacionados: ["sara", "carolina", "giovanni-1822", "rachele", "benedetto-1825", "adelaide", "emilia", "elia", "assunta"],
     resumo: "O casamento de 1822 o registra com 28 anos em San Pietro in Candeglia. O nascimento de Giovanni documenta a família em Usella já em novembro de 1822.",
-    fatos: ["Casou-se com Sara Trinci em 26 de janeiro de 1822.", "Trabalhou com cobre. Estava vivo no censo de 1841 e já era falecido em março de 1866."],
-    ressalva: "O nascimento e o óbito continuam em pesquisa. Pietro ainda não foi identificado nos extratos de óbitos de Cantagallo de 1842 a 1848, 1855, 1859 e 1863. A busca também segue em Borgo a Mozzano, onde Sara morava em 1866.",
-    fontes: ["S199", "S200", "S218", "S219", "S201", "S202", "S213", "S125", "S127", "S232", "S229", "S223", "S224", "S228"],
+    fatos: ["Casou-se com Sara Trinci em 26 de janeiro de 1822.", "Foi fabricante de cobre. Estava vivo no censo de 1841 e já era falecido em 8 de março de 1866.", "Nos proclamas de Assunta, a anotação nº 21 associa o domicílio de Pietro e Sara a Borgo a Mozzano."],
+    ressalva: "O nascimento e o óbito continuam em pesquisa. Pietro ainda não foi identificado nos extratos consultados de Cantagallo. O domicílio citado nos proclamas orienta a busca em Borgo a Mozzano, onde o local do óbito ainda precisa ser verificado.",
+    fontes: ["S199", "S200", "S218", "S219", "S201", "S202", "S213", "S125", "S127", "S232", "S59", "S234", "S229", "S233", "S236", "S223", "S224", "S228"],
   },
   sara: {
     nome: "Sara Trinci", data: "c. 1796–1801", lugar: "Pistoia, Toscana",
@@ -77,7 +77,7 @@ const pessoas = {
     resumo: "Filha de Bartolomeo Trinci e Celeste Bucciantini. Casou-se com Pietro Cerchi em Candeglia em 1822 e morreu em Lucca em 29 de agosto de 1871.",
     fatos: ["O óbito informa que nasceu em Pistoia, era fiandeira e morava em Borgo a Mozzano."],
     ressalva: "As idades do casamento, do censo e do óbito sustentam estimativas diferentes de nascimento.",
-    fontes: ["S199", "S218", "S219", "S202", "S213", "S116", "S117", "S118"],
+    fontes: ["S199", "S218", "S219", "S202", "S213", "S127", "S116", "S117", "S118"],
   },
   "benedetto-cerchi": {
     nome: "Benedetto Cerchi", relacionados: ["stella", "pietro-cerchi"],
@@ -207,6 +207,8 @@ const pessoas = {
   assunta: {
     nome: "Maria Assunta Cerchi", data: "18 jan. 1837", lugar: "Usella, Cantagallo",
     pais: ["pietro-cerchi", "sara"], resumo: "Nasceu e foi batizada em San Lorenzo a Usella. Seus proclamas de 1866 com Ferdinando Bettini confirmam a filiação.",
+    fatos: ["Em março de 1866, morava em Vaiano, então no município de Prato, e trabalhava como trançadeira. Ferdinando, operário e viúvo, também morava em Vaiano."],
+    ressalva: "Os proclamas indicam que o casal pretendia celebrar o casamento perante o oficial de Prato. O assento da cerimônia continua em pesquisa.",
     fontes: ["S205", "S202", "S125", "S126", "S127"],
   },
   "ferdinando-maria": {
@@ -260,7 +262,7 @@ const pessoas = {
     resumo: "Nasceu e foi batizado em Borgo a Mozzano em junho de 1857. O extrato nomeia os pais, Isaia Cerchi e Faustina Ciardi, e os avôs paterno e materno, Pietro e Benedetto.",
     fatos: ["No pedido de proclamas com Natalina Barsanti, de 26 de junho de 1884, declarou ter 27 anos. O oficial registrou que juntou aos anexos as certidões de nascimento dos noivos, emitidas pelo pároco de Borgo a Mozzano."],
     ressalva: "O nascimento parece ter ocorrido em 22 de junho. O dia foi reforçado a tinta no extrato e a leitura ainda precisa ser confirmada.",
-    fontes: ["S232", "S71", "S74", "S231"],
+    fontes: ["S232", "S71", "S74", "S59", "S235", "S56", "S231"],
   },
   "maria-concetta": {
     nome: "Maria Concetta Cerchi", data: "19 dez. 1863", pais: ["isaia", "faustina"],
@@ -270,7 +272,7 @@ const pessoas = {
 };
 
 const linhasDePesquisa = [
-  { lugar: "Borgo a Mozzano · Usella", titulo: "O óbito de Pietro Cerchi", texto: "O nascimento de Ernesto documenta a família em Borgo a Mozzano em 1857. Procurar Pietro nos óbitos locais e nos anos de Cantagallo que ainda faltam, cruzando cada candidato com Sara Trinci e o ofício ligado ao cobre.", pessoa: "pietro-cerchi", fonte: "S229" },
+  { lugar: "Borgo a Mozzano · Usella", titulo: "O óbito de Pietro Cerchi", texto: "Os proclamas de Assunta associam o domicílio de seus pais a Borgo a Mozzano. A busca segue nas duplicatas paroquiais de Lucca, no índice civil local de 1866 e nos anos de Cantagallo que ainda faltam.", pessoa: "pietro-cerchi", fonte: "S59" },
   { lugar: "Candeglia · Pistoia", titulo: "Os pais de Pietro e Sara", texto: "Buscar o casamento dos pais de Pietro e dos pais de Sara, além dos batismos do casal. Uma segunda fonte pode confirmar a grafia de Tonini.", pessoa: "pietro-cerchi", fonte: "S209" },
   { lugar: "San Lorenzo a Usella · Cantagallo", titulo: "O nascimento de Isaia", texto: "O livro paroquial de batismos cobre 1825 e tem índice. A entrada de Benedetto pode esclarecer se os dois prenomes eram usados pela mesma pessoa.", pessoa: "isaia", fonte: "S220" },
   { lugar: "Vaiano · Sofignano", titulo: "O batismo de Benedetto Ciardi", texto: "Usar os pais identificados no casamento de 1823 para procurar o batismo por volta de 1799 nos livros paroquiais disponíveis.", pessoa: "benedetto-ciardi", fonte: "S211" },
@@ -278,6 +280,14 @@ const linhasDePesquisa = [
 ];
 
 const notasDeFonte = {
+  S56: {
+    texto: "Para Ernesto, procure a classe dos nascidos em 1857, na Leva de 1877, folhas 34r–61v. Para Dante, a mesma unidade cobre as classes de 1859 e 1860. A ficha descreve o volume. As entradas individuais ainda precisam ser consultadas.",
+    registros: ["S232", "S55", "S57"],
+  },
+  S59: {
+    texto: "No inventário, a unidade 226 inclui Borgo a Mozzano em 1845–1855. A unidade 247 inclui San Giacomo, também chamado San Jacopo, em 1856–1871. Procure os óbitos de Pietro e o batismo nº 182 de Ernesto na unidade 247. A unidade 266 cobre 1871–1884 e inclui San Jacopo e San Rocco. O PDF é um inventário dos livros.",
+    registros: ["S127", "S234", "S232", "S235", "S110"],
+  },
   S02: {
     texto: "Na matrícula da Hospedaria, procure a família 55130 na página 274 do livro 47. O grupo reúne Dante, Zelinda e Ostilio Cerchi. Ostilio é registrado como irmão de Dante.",
     registros: ["S110", "S73"],
@@ -406,7 +416,7 @@ const notasDeFonte = {
   },
   S229: {
     texto: "Foram pesquisadas as colunas de nomes dos extratos de óbito. Pietro Cerchi, marido de Sara Trinci, não foi identificado nos anos listados. Há trechos de leitura difícil e a data e o lugar do óbito seguem em aberto.",
-    registros: ["S202", "S125", "S127", "S135", "S136", "S137", "S223", "S224", "S230"],
+    registros: ["S202", "S125", "S127", "S135", "S136", "S137", "S223", "S224", "S230", "S233"],
     volumes: [
       ["1842 · 70 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36231244"],
       ["1843 · 101 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36231491"],
@@ -430,6 +440,41 @@ const notasDeFonte = {
   },
   S232: {
     texto: "Na imagem 119, procure a terceira e última linha preenchida, entrada nº 113. À esquerda estão Ernesto, Isaia e Pietro. À direita estão Faustina Ciardi, identificada como fiandeira, e o avô materno Benedetto. Procure junho de 1857 na capa do extrato, na imagem 118, e a referência paroquial nº 182 na última coluna da entrada.",
-    registros: ["S71", "S87", "S171", "S168"],
+    registros: ["S71", "S87", "S171", "S168", "S59", "S56", "S235"],
+  },
+  S125: {
+    texto: "Na página esquerda, procure a anotação nº 21, de 18 de março de 1866. Ela registra Assunta como natural de Usella, residente em Vaiano e trançadeira. Descreve Pietro, já falecido, como fabricante de cobre e associa o domicílio de Pietro e Sara a Borgo a Mozzano.",
+    registros: ["S126", "S127", "S59", "S234"],
+  },
+  S127: {
+    texto: "Leia o alto da página esquerda, continuação da anotação nº 25 iniciada na imagem 23. O texto repete a residência de Assunta em Vaiano e a de Sara em Borgo a Mozzano. A indicação de que a cerimônia seria celebrada perante o oficial de Prato está no fim da página direita da imagem 23.",
+    registros: ["S125", "S126", "S59"],
+  },
+  S233: {
+    texto: "A segunda leitura em Cantagallo cobriu as colunas de nomes nos volumes abaixo. Nenhuma entrada foi identificada como Pietro Cerchi, marido de Sara Trinci. Há linhas de leitura difícil, e o resultado se limita aos extratos consultados.",
+    registros: ["S229", "S59", "S236"],
+    volumes: [
+      ["1849 · 101 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36232969"],
+      ["1850 · 77 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36233215"],
+      ["1854 · 111 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36236423"],
+      ["1856 · 95 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36236920"],
+      ["1857 · 103 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36237142"],
+      ["1858 · 95 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36221183"],
+      ["1860 · 102 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36237624"],
+      ["1861 · 102 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36237859"],
+      ["1862 · 107 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36238094"],
+    ],
+  },
+  S234: {
+    texto: "O livro municipal começa em 2 de janeiro de 1866. O índice anual vem após o fólio 140. Essas páginas permitem testar o intervalo até 8 de março, quando Pietro já aparece como falecido nos proclamas.",
+    registros: ["S125", "S59", "S236"],
+  },
+  S235: {
+    texto: "Para localizar o casamento de Ernesto e Natalina, procure Cerchi e Barsanti no índice das páginas 133–140. O nº 35 pertence aos proclamas. O número do casamento e a certidão de nascimento anexada ainda estão em pesquisa.",
+    registros: ["S71", "S232", "S59", "S56"],
+  },
+  S236: {
+    texto: "A página impressa 27 do inventário M/10 lista os repertórios anuais de óbitos masculinos. Para 1856–1865, procure as unidades 11374–11383 nas bobinas 188–193. Os índices organizam os nomes por sobrenome e podem indicar outra localidade. A ficha localiza os índices, cuja seção Cerchi ainda precisa ser consultada.",
+    registros: ["S229", "S233", "S59"],
   },
 };

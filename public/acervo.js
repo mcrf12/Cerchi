@@ -447,12 +447,12 @@ const acervo = {
     "nota": "Cota 975; cobre 1861–1862"
   },
   "S56": {
-    "titulo": "Dante Cerchi; classes 1859–1860",
+    "titulo": "Listas de leva para Ernesto e Dante Cerchi",
     "arquivo": "ArchiVista Lucca — lista de leva Borgo a Mozzano, nascidos 1856–1860",
     "categoria": "Catálogo arquivístico oficial",
     "url": "https://archivista.provincia.lucca.it/fonds/181/units/62480",
     "evidencia": "Alta para localização; ato ainda não lido",
-    "nota": "Cota 974; cobre 1859–1860"
+    "nota": "Cota 974. A classe de 1857, de Ernesto, está nas folhas 34r–61v. O volume também cobre as classes de 1859–1860 atribuídas a Dante."
   },
   "S57": {
     "titulo": "Fundo de listas de leva da província de Lucca",
@@ -471,12 +471,14 @@ const acervo = {
     "nota": "Pedido deve informar nome, comune e faixa máxima de três anos"
   },
   "S59": {
-    "titulo": "Terceira rota para o batismo de Ostilio",
+    "titulo": "Duplicatas paroquiais de Borgo a Mozzano",
     "arquivo": "Archivio Storico Diocesano di Lucca — duplicatas paroquiais",
     "categoria": "Inventário eclesiástico oficial",
-    "url": "https://www.diocesilucca.it/archivio/wp-content/uploads/sites/9/2022/06/DuplicatiParrocchiali.pdf",
-    "evidencia": "Alta para existência da série; ato ainda não lido",
-    "nota": "Unidade 247 cobre 1856–1871 e inclui paróquias de Borgo a Mozzano"
+    "url": "https://www.diocesilucca.it/archivio/wp-content/uploads/sites/9/2022/06/DuplicatiParrocchiali.pdf#page=44",
+    "paroquia": "San Giacomo (San Jacopo) e outras paróquias de Borgo a Mozzano",
+    "cota": "Duplicati atti parrocchiali, unidades 226, 247 e 266",
+    "evidencia": "Confirma a descrição dos livros no inventário.",
+    "nota": "Batismos, matrimônios e óbitos. A unidade 247 cobre 1856–1871."
   },
   "S60": {
     "titulo": "Mudanças de jurisdição da Garfagnana",
@@ -1032,7 +1034,8 @@ const acervo = {
     "categoria": "Registro civil primário — imagem original",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89WQ-PZLY?view=fullText&lang=pt&groupId=M9CW-SR7",
     "evidencia": "Muito alta",
-    "nota": "DGS 007121239, item 33; pedido nº 16 de 08/03/1866; publicações em 11 e 18 de março"
+    "cota": "DGS 007121239, item 33, imagem 22, anotação nº 21",
+    "nota": "O pedido nº 16 é de 08/03/1866. A anotação nº 21 é de 18/03/1866 e registra Assunta em Vaiano e o domicílio do casal Pietro–Sara em Borgo a Mozzano."
   },
   "S126": {
     "titulo": "Início da segunda cópia; Ferdinando, 41 anos, viúvo, natural e residente em Vaiano",
@@ -1048,7 +1051,8 @@ const acervo = {
     "categoria": "Registro civil primário — imagem original",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99WQ-P8ZN?view=fullText&lang=pt&groupId=M9CW-SR7",
     "evidencia": "Muito alta",
-    "nota": "Confirma Assunta e reduz o óbito de Pietro a 1841–08/03/1866; residência da noiva tem leitura incerta"
+    "cota": "DGS 007121239, item 33, imagem 24, continuação da anotação nº 25",
+    "nota": "Assunta, 28 anos, natural de Usella e residente em Vaiano. Sara consta em Borgo a Mozzano e Pietro já era falecido."
   },
   "S128": {
     "titulo": "Repete Sara Trinci, Pietro Cerchi e os pais de Sara",
@@ -1969,5 +1973,38 @@ const acervo = {
     "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36229006/wrNB67p",
     "evidencia": "Confirma naturalidade, mês e ano de nascimento e batismo, pais e prenomes dos dois avôs.",
     "nota": "O dia tem algarismos reforçados a tinta. A data exata permanece em pesquisa."
+  },
+  "S233": {
+    "titulo": "Segunda busca pelo óbito de Pietro Cerchi em Cantagallo",
+    "arquivo": "Portale Antenati · Archivio di Stato di Firenze",
+    "categoria": "Volumes civis primários — varredura visual",
+    "paroquia": "Cantagallo, incluindo San Lorenzo a Usella",
+    "cota": "Morti 1849–1850, 1854, 1856–1858 e 1860–1862",
+    "evidencia": "Pietro Cerchi não identificado nas colunas consultadas.",
+    "nota": "Os nove volumes somam 893 imagens, incluindo capas e páginas em branco."
+  },
+  "S234": {
+    "titulo": "Registro municipal de óbitos de Borgo a Mozzano em 1866",
+    "arquivo": "ArchiVista · Comune di Borgo a Mozzano",
+    "categoria": "Catálogo arquivístico oficial",
+    "url": "https://archivista.provincia.lucca.it/fonds/1129/units/70760",
+    "cota": "Segnatura 1555, índice no fólio 140/1 (1–6)",
+    "evidencia": "Confirma a existência do volume e do índice. Busca nominal pendente."
+  },
+  "S235": {
+    "titulo": "Registro municipal de matrimônios de Borgo a Mozzano em 1884",
+    "arquivo": "ArchiVista · Comune di Borgo a Mozzano",
+    "categoria": "Catálogo arquivístico oficial",
+    "url": "https://archivista.provincia.lucca.it/fonds/1128/units/70364",
+    "cota": "Segnatura 1489, índice nas páginas 133–140",
+    "evidencia": "Confirma a existência do volume e do índice. Assento de Ernesto e Natalina ainda em pesquisa."
+  },
+  "S236": {
+    "titulo": "Repertórios anuais de óbito da Toscana até 1865",
+    "arquivo": "Archivio di Stato di Firenze · Stato civile di Toscana",
+    "categoria": "Inventário arquivístico oficial",
+    "url": "https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/m10_stato_civile.pdf#page=35",
+    "cota": "Inventário M/10, página impressa 27, Morti maschi",
+    "evidencia": "Confirma as cotas dos índices. Entrada de Pietro ainda em pesquisa."
   }
 };
