@@ -52,24 +52,24 @@ const pessoas = {
     nome: "Isaia Cerchi", data: "c. 1824–1825", lugar: "Usella, Cantagallo",
     pais: ["pietro-cerchi", "sara"], relacionados: ["faustina", "benedetto-1825", "rachele", "adelaide", "assunta"],
     resumo: "Fabricante de cobre e filho de Pietro Cerchi e Sara Trinci. O censo de Usella o registrou com 16 anos em 1841.",
-    fatos: ["Casou-se com Faustina Ciardi em 26 de abril de 1855, na paróquia de San Lorenzo a Usella.", "Estava vivo em junho de 1884 e já era falecido em abril de 1892, segundo atos de seus filhos."],
+    fatos: ["Casou-se com Faustina Ciardi em 26 de abril de 1855, na paróquia de San Lorenzo a Usella.", "Morava em Borgo a Mozzano em 26 de junho de 1884, quando o pedido de proclamas do filho Ernesto o registrou com 59 anos. Já era falecido em 30 de abril de 1892, quando a filha Maria Concetta se casou."],
     ressalva: "Um Benedetto Cerchi nasceu em 1825 dos mesmos pais. A idade e a paróquia são compatíveis com as de Isaia. A identidade entre os dois continua em pesquisa.",
-    fontes: ["S171", "S202", "S203", "S220", "S225", "S222", "S71", "S72"],
+    fontes: ["S171", "S202", "S203", "S220", "S225", "S222", "S232", "S71", "S72"],
   },
   faustina: {
     nome: "Maria Faustina Ciardi", data: "30 jan. 1835", lugar: "Vaiano, Toscana",
     pais: ["benedetto-ciardi", "rosa-macii"], relacionados: ["isaia", "clementina", "teresa-ciardi", "lodovico", "angiolo-ciardi"],
     resumo: "Nasceu em Vaiano, filha de Benedetto Ciardi e Rosa Macii. O ato pré-unitário registra seu batismo no dia seguinte.",
     fatos: ["Casou-se com Isaia Cerchi em Usella, em 1855. O nascimento indica que tinha 20 anos, embora o casamento registre 23."],
-    fontes: ["S168", "S171", "S65", "S104"],
+    fontes: ["S168", "S171", "S65", "S104", "S232"],
   },
   "pietro-cerchi": {
     nome: "Pietro Cerchi", data: "c. 1794", lugar: "Candeglia e Usella, Toscana",
     pais: ["benedetto-cerchi", "stella"], relacionados: ["sara", "carolina", "giovanni-1822", "rachele", "benedetto-1825", "adelaide", "emilia", "elia", "assunta"],
     resumo: "O casamento de 1822 o registra com 28 anos em San Pietro in Candeglia. O nascimento de Giovanni documenta a família em Usella já em novembro de 1822.",
     fatos: ["Casou-se com Sara Trinci em 26 de janeiro de 1822.", "Trabalhou com cobre. Estava vivo no censo de 1841 e já era falecido em março de 1866."],
-    ressalva: "O nascimento e o óbito continuam em pesquisa.",
-    fontes: ["S199", "S200", "S218", "S219", "S201", "S202", "S213", "S125", "S127", "S223", "S224", "S228"],
+    ressalva: "O nascimento e o óbito continuam em pesquisa. Pietro ainda não foi identificado nos extratos de óbitos de Cantagallo de 1842 a 1848, 1855, 1859 e 1863. A busca também segue em Borgo a Mozzano, onde Sara morava em 1866.",
+    fontes: ["S199", "S200", "S218", "S219", "S201", "S202", "S213", "S125", "S127", "S232", "S229", "S223", "S224", "S228"],
   },
   sara: {
     nome: "Sara Trinci", data: "c. 1796–1801", lugar: "Pistoia, Toscana",
@@ -250,14 +250,17 @@ const pessoas = {
     fontes: ["S73", "S02", "S03"],
   },
   leopoldo: {
-    nome: "Enrico Leopoldo Cerchi", data: "12 ago. 1855 · † 1938", lugar: "Usella, Cantagallo",
-    pais: ["isaia", "faustina"], resumo: "Nasceu em Usella. O casamento com Eleonora Testa e o óbito também identificam seus pais.",
+    nome: "Leopoldo Cerchi (Enrico no nascimento)", data: "12 ago. 1855 · † 1938", lugar: "Usella, Cantagallo",
+    pais: ["isaia", "faustina"], resumo: "Nasceu e foi batizado em Usella como Enrico. A certidão anexada ao casamento com Eleonora Testa dá os mesmos pais, data e local de nascimento, com o prenome Leopoldo.",
+    fatos: ["O padrinho do batismo também se chamava Leopoldo."],
     fontes: ["S87", "S70", "S82", "S83"],
   },
   ernesto: {
-    nome: "Ernesto Cerchi", data: "c. 1857", pais: ["isaia", "faustina"],
-    resumo: "Os proclamas com Natalina Barsanti registram a filiação e informam que Isaia ainda vivia em junho de 1884.",
-    fontes: ["S71", "S74"],
+    nome: "Ernesto Cerchi", data: "jun. 1857", lugar: "Borgo a Mozzano, Lucca", pais: ["isaia", "faustina"],
+    resumo: "Nasceu e foi batizado em Borgo a Mozzano em junho de 1857. O extrato nomeia os pais, Isaia Cerchi e Faustina Ciardi, e os avôs paterno e materno, Pietro e Benedetto.",
+    fatos: ["No pedido de proclamas com Natalina Barsanti, de 26 de junho de 1884, declarou ter 27 anos. O oficial registrou que juntou aos anexos as certidões de nascimento dos noivos, emitidas pelo pároco de Borgo a Mozzano."],
+    ressalva: "O nascimento parece ter ocorrido em 22 de junho. O dia foi reforçado a tinta no extrato e a leitura ainda precisa ser confirmada.",
+    fontes: ["S232", "S71", "S74", "S231"],
   },
   "maria-concetta": {
     nome: "Maria Concetta Cerchi", data: "19 dez. 1863", pais: ["isaia", "faustina"],
@@ -267,6 +270,7 @@ const pessoas = {
 };
 
 const linhasDePesquisa = [
+  { lugar: "Borgo a Mozzano · Usella", titulo: "O óbito de Pietro Cerchi", texto: "O nascimento de Ernesto documenta a família em Borgo a Mozzano em 1857. Procurar Pietro nos óbitos locais e nos anos de Cantagallo que ainda faltam, cruzando cada candidato com Sara Trinci e o ofício ligado ao cobre.", pessoa: "pietro-cerchi", fonte: "S229" },
   { lugar: "Candeglia · Pistoia", titulo: "Os pais de Pietro e Sara", texto: "Buscar o casamento dos pais de Pietro e dos pais de Sara, além dos batismos do casal. Uma segunda fonte pode confirmar a grafia de Tonini.", pessoa: "pietro-cerchi", fonte: "S209" },
   { lugar: "San Lorenzo a Usella · Cantagallo", titulo: "O nascimento de Isaia", texto: "O livro paroquial de batismos cobre 1825 e tem índice. A entrada de Benedetto pode esclarecer se os dois prenomes eram usados pela mesma pessoa.", pessoa: "isaia", fonte: "S220" },
   { lugar: "Vaiano · Sofignano", titulo: "O batismo de Benedetto Ciardi", texto: "Usar os pais identificados no casamento de 1823 para procurar o batismo por volta de 1799 nos livros paroquiais disponíveis.", pessoa: "benedetto-ciardi", fonte: "S211" },
@@ -295,12 +299,12 @@ const notasDeFonte = {
     registros: ["S110"],
   },
   S87: {
-    texto: "Procure Cerchi Enrico na primeira linha da página, logo abaixo dos cabeçalhos. À esquerda aparecem a data, o pai Isaia e o avô Pietro. À direita estão Faustina Ciardi, o avô Benedetto e a paróquia de Usella.",
+    texto: "Procure Cerchi Enrico na primeira linha da imagem 66, nº 75. À esquerda aparecem a data, o pai Isaia e o avô Pietro. À direita estão Faustina Ciardi, o avô Benedetto e a paróquia de Usella. O prenome do padrinho, Leopoldo, está na penúltima coluna.",
     registros: ["S82", "S83"],
   },
   S71: {
-    texto: "Nos proclamas de 17 de junho de 1884, procure Ernesto Cerchi e Natalina Barsanti no nº 35. O registro nomeia os pais de Ernesto, Isaia Cerchi e Faustina Ciardi.",
-    registros: ["S171", "S74"],
+    texto: "Na página da esquerda, procure o nº 35. A primeira linha data o pedido em 26 de junho de 1884. O primeiro parágrafo dá a idade de Ernesto e os nomes dos pais. Perto do meio da folha, a linha com «lo sposo essere nato» informa a naturalidade. No último parágrafo, o oficial lista as certidões anexadas.",
+    registros: ["S232", "S171", "S74"],
   },
   S72: {
     texto: "No ato 9 de Palermo, de 30 de abril de 1892, procure Maria Concetta Cerchi e Salvatore Pipitone. A noiva consta como filha do falecido Isaia e de Faustina. Os anexos dão a data de nascimento de Maria Concetta.",
@@ -399,5 +403,33 @@ const notasDeFonte = {
       ["Ficha de 1849", "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/4917.html"],
       ["Ficha de 1866–1871", "https://www.beweb.chiesacattolica.it/UI/fondi_html/CEI259A000012004001/UA/4918.html"],
     ],
+  },
+  S229: {
+    texto: "Foram pesquisadas as colunas de nomes dos extratos de óbito. Pietro Cerchi, marido de Sara Trinci, não foi identificado nos anos listados. Há trechos de leitura difícil e a data e o lugar do óbito seguem em aberto.",
+    registros: ["S202", "S125", "S127", "S135", "S136", "S137", "S223", "S224", "S230"],
+    volumes: [
+      ["1842 · 70 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36231244"],
+      ["1843 · 101 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36231491"],
+      ["1844 · 89 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36231740"],
+      ["1845 · 96 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36231988"],
+      ["1846 · 76 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36232236"],
+      ["1847 · 89 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36232476"],
+      ["1848 · 76 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36232732"],
+      ["1855 · 113 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36236670"],
+      ["1859 · 104 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36237372"],
+      ["1863 · 98 imagens", "https://antenati.cultura.gov.it/ark:/12657/an_ua36238345"],
+    ],
+  },
+  S230: {
+    texto: "A capa da imagem 2 traz «registro dei matrimonii» e janeiro de 1857. A tabela de dezembro, na imagem 65, também traz 1857. Para ler os óbitos de 1859, abra o volume de cota 2106 na lista de S229.",
+    registros: ["S229"],
+  },
+  S231: {
+    texto: "A busca nominal em Cantagallo foi negativa. O nascimento e o batismo foram localizados no volume de Borgo a Mozzano, em S232.",
+    registros: ["S232", "S71"],
+  },
+  S232: {
+    texto: "Na imagem 119, procure a terceira e última linha preenchida, entrada nº 113. À esquerda estão Ernesto, Isaia e Pietro. À direita estão Faustina Ciardi, identificada como fiandeira, e o avô materno Benedetto. Procure junho de 1857 na capa do extrato, na imagem 118, e a referência paroquial nº 182 na última coluna da entrada.",
+    registros: ["S71", "S87", "S171", "S168"],
   },
 };

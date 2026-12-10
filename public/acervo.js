@@ -572,12 +572,14 @@ const acervo = {
   },
   "S71": {
     "titulo": "Ernesto Cerchi e Natalina Barsanti; pais de Ernesto",
-    "arquivo": "FamilySearch — proclamas nº 35, Borgo a Mozzano, 1884",
+    "arquivo": "FamilySearch — Borgo a Mozzano, publicações de matrimônio de 1884",
+    "paroquia": "Borgo a Mozzano, Lucca",
+    "cota": "Publicações nº 35, página esquerda",
     "categoria": "Registro civil primário",
     "url": "https://www.familysearch.org/ark:/61903/1:1:XWTV-SJR2?lang=pt",
     "digitalizacao": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99W7-G9YB?cc=2043811&lang=pt",
     "evidencia": "Muito alta para filiação e intenção matrimonial",
-    "nota": "Ernesto, c.1857, filho de Isaia Cerchi e Faustina Ciardi; Isaia vivo em 17/06/1884"
+    "nota": "Pedido de 26/06/1884. Ernesto tinha 27 anos, nasceu em Borgo a Mozzano e era filho de Isaia Cerchi, que estava vivo, e Faustina Ciardi."
   },
   "S72": {
     "titulo": "Maria Concetta Cerchi e Salvatore Pipitone; pais da noiva",
@@ -703,14 +705,14 @@ const acervo = {
     "nota": "26/04/1855 em S. Lorenzo a Usella; comprova Pietro Cerchi + Sara Trinci e Benedetto Ciardi + Rosa; leitura Trinci corrigida pelo censo de 1841 e pelo óbito de 1871"
   },
   "S87": {
-    "titulo": "Nascimento de Enrico Leopoldo Cerchi, registrado como Enrico",
+    "titulo": "Nascimento e batismo de Leopoldo Cerchi, registrado como Enrico",
     "arquivo": "Portale Antenati — nascimento Enrico/Leopoldo Cerchi, 1855",
     "categoria": "Registro de nascimento/batismo primário",
     "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36228524/LD29bKq",
     "evidencia": "Muito alta",
-    "nota": "12/08/1855 em Usella; o livro usa Enrico, enquanto documentos adultos usam Leopoldo; data, lugar e pais idênticos",
+    "nota": "Em 12/08/1855, o resumo civil de Usella registra a criança como Enrico e traz um padrinho chamado Leopoldo. A certidão anexada ao casamento dá os mesmos dados de nascimento e filiação, sob o nome Leopoldo.",
     "paroquia": "San Lorenzo a Usella, Cantagallo",
-    "cota": "Nati 1855, segnatura 1220, imagem 66, primeira linha",
+    "cota": "Nati 1855, segnatura 1220, imagem 66, fólio 955, registro nº 75",
     "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36228524/LD29bKq"
   },
   "S88": {
@@ -1123,12 +1125,15 @@ const acervo = {
     "nota": "Nenhuma entrada Cerchi ou leitura plausível Cecchi nas 46 folhas de tabela"
   },
   "S137": {
-    "titulo": "Rota anual exata para o óbito de Pietro Cerchi",
-    "arquivo": "FamilySearch — Morti 1863, Cantagallo, registro 2266",
-    "categoria": "Catálogo primário — acesso restrito",
+    "titulo": "Óbitos de Cantagallo de 1863, com imagens no Portale Antenati",
+    "arquivo": "Archivio di Stato di Firenze — Stato civile preunitario",
+    "categoria": "Registros civis primários — varredura visual",
+    "paroquia": "Cantagallo, incluindo San Lorenzo a Usella",
+    "cota": "Morti 1863, segnatura 2266, 98 imagens",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36238345",
     "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBZH-WJ8?wc=32C4-NQ8%3A228120901%2C228120902%2C228346201%26cc%3D1932364&cc=1932364&lang=pt",
-    "evidencia": "Inconclusiva",
-    "nota": "Zero no texto integral não foi tratado como negativo por cobertura incompleta de OCR"
+    "evidencia": "Pietro Cerchi não identificado nas colunas consultadas",
+    "nota": "O Portale Antenati disponibiliza as 98 imagens. O link de origem remete à cópia do FamilySearch, que tem acesso restrito."
   },
   "S138": {
     "titulo": "Giuseppe, 26 anos, família nº 57, possível irmão ou parente de Benedetto",
@@ -1925,5 +1930,44 @@ const acervo = {
     "paroquia": "San Lorenzo a Usella, Cantagallo",
     "cota": "BeWeB, unidades 4916–4918, Stati d'anime",
     "nota": "As fichas descrevem os manuscritos. As entradas da família ainda precisam ser consultadas."
+  },
+  "S229": {
+    "titulo": "Busca pelo óbito de Pietro Cerchi em Cantagallo",
+    "arquivo": "Portale Antenati · Archivio di Stato di Firenze",
+    "categoria": "Volumes civis primários — varredura visual",
+    "paroquia": "Cantagallo, incluindo San Lorenzo a Usella",
+    "cota": "Morti 1842–1848, 1855, 1859 e 1863",
+    "evidencia": "Pietro Cerchi não identificado nos dez volumes consultados",
+    "nota": "Os volumes somam 912 imagens, incluindo capas e folhas em branco."
+  },
+  "S230": {
+    "titulo": "Matrimônios de 1857 catalogados entre os óbitos de 1859",
+    "arquivo": "Portale Antenati · Archivio di Stato di Firenze",
+    "categoria": "Volume civil primário — identificação pelo conteúdo",
+    "paroquia": "Cantagallo",
+    "cota": "Segnatura 1270, imagens 2 e 65",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36233942/LD2gaGG",
+    "continuacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36233942/LaozD2k",
+    "evidencia": "As capas e as tabelas identificam os extratos de matrimônio de 1857."
+  },
+  "S231": {
+    "titulo": "Nascimentos de Cantagallo de 1857 consultados por Ernesto Cerchi",
+    "arquivo": "Portale Antenati · Archivio di Stato di Firenze",
+    "categoria": "Volume civil primário — varredura visual",
+    "paroquia": "Cantagallo, incluindo San Lorenzo a Usella",
+    "cota": "Nati 1857, 101 imagens",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36229017",
+    "evidencia": "Ernesto Cerchi não identificado no volume."
+  },
+  "S232": {
+    "titulo": "Nascimento e batismo de Ernesto Cerchi em Borgo a Mozzano",
+    "arquivo": "Portale Antenati · Archivio di Stato di Firenze · Stato civile preunitario",
+    "categoria": "Extrato civil primário do registro paroquial de batismos",
+    "paroquia": "Borgo a Mozzano, Lucca",
+    "cota": "Nati 1857, imagem 119, fólio 836, entrada nº 113",
+    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36229006",
+    "digitalizacao": "https://antenati.cultura.gov.it/ark:/12657/an_ua36229006/wrNB67p",
+    "evidencia": "Confirma naturalidade, mês e ano de nascimento e batismo, pais e prenomes dos dois avôs.",
+    "nota": "O dia tem algarismos reforçados a tinta. A data exata permanece em pesquisa."
   }
 };
