@@ -8,10 +8,15 @@
   <meta name="theme-color" content="#f8f4ec">
   <title>Família Cerchi · Arquivo de família</title>
   <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="mapa.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script defer src="dados.js"></script>
   <script defer src="acervo.js"></script>
   <script defer src="trechos.js"></script>
   <script defer src="site.js"></script>
+  <script defer src="mapa-dados.js"></script>
+  <script defer src="mapa.js"></script>
 </head>
 <body>
   <a class="pular" href="#arvore">Ir para a árvore</a>
@@ -20,6 +25,7 @@
       <a class="brand" href="#">Família Cerchi</a>
       <nav aria-label="Navegação principal">
         <a href="#arvore">Árvore</a>
+        <a href="#mapa">Mapa</a>
         <a href="#acervo">Acervo</a>
         <a href="#pesquisa">Em pesquisa</a>
       </nav>
@@ -37,12 +43,13 @@
         </div>
       </div>
       <figure class="hero-figure">
-        <button class="cover" type="button" data-fonte="S199">
-          <img src="assets/documentos/S199-capa.webp" width="1100" height="665"
-            alt="Página manuscrita do livro de casamentos de Porta San Marco, de 1822">
-          <span class="cover-label">Ver documento</span>
-        </button>
-        <figcaption><strong>Candeglia, 1822</strong><span>Casamento de Pietro Cerchi e Sara Trinci</span></figcaption>
+        <div class="cover map-cover">
+          <div id="mapa-capa" class="map-cover-canvas" aria-hidden="true"></div>
+          <a class="map-cover-link" href="#mapa" aria-label="Explorar o mapa de onde nasceram os antepassados">
+            <span class="cover-label">Explorar o mapa</span>
+          </a>
+        </div>
+        <figcaption><strong>Toscana</strong><span>Onde nasceram os antepassados de Aída</span></figcaption>
       </figure>
     </section>
     <section id="arvore" class="section tree-section">
@@ -80,6 +87,47 @@
             <span><i class="legend-line pending-line"></i> Filiação em pesquisa</span>
             <span><strong>c.</strong> Data aproximada</span>
           </div>
+        </div>
+      </div>
+    </section>
+    <section id="mapa" class="section map-section">
+      <div class="container">
+        <div class="section-heading">
+          <div><h2>Onde nasceram</h2>
+          <p>Os lugares de nascimento na Toscana, por ramo da família. Selecione um ponto para ver quem nasceu ali e abrir a ficha.</p></div>
+          <div class="switch" role="group" aria-label="Pessoas no mapa">
+            <button id="mapa-diretos" type="button" aria-pressed="true">Antepassados</button>
+            <button id="mapa-todos" type="button" aria-pressed="false">Com irmãos</button>
+          </div>
+        </div>
+        <div class="map-layout">
+          <div class="map-frame">
+            <div id="mapa-toscana" class="map-canvas" aria-label="Mapa dos lugares de nascimento na Toscana"></div>
+            <div id="mapa-italia" class="map-inset" aria-hidden="true"></div>
+          </div>
+          <aside class="map-side" aria-label="Legenda e lugares do mapa">
+            <div>
+              <h3>Ramos</h3>
+              <ul id="mapa-ramos" class="map-legend"></ul>
+            </div>
+            <div>
+              <h3>O lugar é</h3>
+              <ul class="map-legend">
+                <li><span class="map-pin" style="--pin: var(--muted); --size: 16px"></span><span>Documentado<small>Lido no assento de nascimento ou declarado em outro registro.</small></span></li>
+                <li><span class="map-pin is-estimado" style="--pin: var(--muted); --size: 16px"></span><span>Estimado<small>Onde a família morava na época. Ainda sem documento.</small></span></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Lugares</h3>
+              <p id="mapa-resumo" class="map-summary" role="status"></p>
+              <div id="mapa-lugares" class="map-places"></div>
+            </div>
+          </aside>
+        </div>
+        <div class="map-unknown">
+          <h3>Ainda sem lugar de nascimento</h3>
+          <p id="mapa-sem-lugar-resumo"></p>
+          <div id="mapa-sem-lugar" class="map-missing"></div>
         </div>
       </div>
     </section>
