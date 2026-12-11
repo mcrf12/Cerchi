@@ -2169,5 +2169,22 @@ const acervo = {
     "paroquia": "Igreja primacial de Pisa",
     "cota": "Stato civile preunitario, Nati 1859 e 1860, município de Pisa",
     "evidencia": "Volumes localizados. Busca nominal em andamento."
+  },
+  "S253": {
+    "titulo": "Índices decenais de óbitos da Toscana, 1808–1837",
+    "arquivo": "Archivio di Stato di Firenze · Portale Antenati",
+    "categoria": "Índice de registros primários",
+    "url": "https://antenati.cultura.gov.it/search-registry/?serie=36198515&descrizione=Toscana&s_facet_query=tipologia_ss%3A%22Morti%2C%20indici%20decennali%22",
+    "cota": "Stato civile di Toscana, Repertori decennali alfabetici, Morti",
+    "evidencia": "Volumes localizados. Entradas dos quatro antepassados por localizar."
+  },
+  "S254": {
+    "titulo": "Busca nos óbitos de Porta San Marco, 1821–1823",
+    "arquivo": "Archivio di Stato di Firenze · Portale Antenati",
+    "categoria": "Coleção de registros primários",
+    "url": "https://antenati.cultura.gov.it/search-registry/?tipologia=Morti&serie=36199265&lang=it",
+    "paroquia": "Porta San Marco, Pistoia",
+    "cota": "Stato civile preunitario, Morti, registros 37, 47 e 57",
+    "evidencia": "Nenhuma identificação segura de Benedetto, Stella, Bartolomeo ou Celeste nos três volumes."
   }
 };

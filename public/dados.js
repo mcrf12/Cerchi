@@ -134,23 +134,23 @@ const pessoas = {
     nome: "Benedetto Cerchi", relacionados: ["stella", "pietro-cerchi"],
     resumo: "Pai de Pietro Cerchi, identificado no casamento de 1822 em San Pietro in Candeglia.",
     ressalva: "Seu casamento e seu nascimento continuam em pesquisa.",
-    fontes: ["S199", "S209"],
+    fontes: ["S199", "S209", "S253", "S254"],
   },
   stella: {
     nome: "Stella Tonini", relacionados: ["benedetto-cerchi", "pietro-cerchi"],
     resumo: "Mãe de Pietro Cerchi, identificada no casamento do filho em Candeglia.",
     ressalva: "Tonini é a leitura provável do sobrenome no manuscrito. Procuramos uma segunda ocorrência para confirmar a grafia.",
-    fontes: ["S199", "S209"],
+    fontes: ["S199", "S209", "S253", "S254"],
   },
   bartolomeo: {
     nome: "Bartolomeo Trinci", relacionados: ["celeste", "sara"],
     resumo: "Pai de Sara Trinci. O casamento de Sara registra o prenome abreviado. O óbito de 1871 traz Bartolomeo por extenso.",
-    fontes: ["S199", "S116", "S118", "S209"],
+    fontes: ["S199", "S116", "S118", "S209", "S253", "S254"],
   },
   celeste: {
     nome: "Celeste Bucciantini", relacionados: ["bartolomeo", "sara"],
     resumo: "Mãe de Sara Trinci. O óbito da filha informa o prenome, e o casamento em Candeglia recupera o sobrenome Bucciantini.",
-    fontes: ["S199", "S116", "S118", "S209"],
+    fontes: ["S199", "S116", "S118", "S209", "S253", "S254"],
   },
   "benedetto-ciardi": {
     nome: "Benedetto Ciardi", data: "c. 1799", lugar: "Vaiano, Toscana",
@@ -325,7 +325,9 @@ const pessoas = {
 const linhasDePesquisa = [
   { lugar: "Cerageto · Castiglione · Montignoso", titulo: "Os antepassados de Pasquale e Chiara Pioli", texto: "O casamento de 1854 identifica os pais dos dois noivos e registra os prenomes Sebastiano e Pietro na geração anterior. A certidão paroquial está entre os anexos. Buscar os comprovantes de nascimento e o óbito de Giusta citados na declaração, além dos livros de Cerageto, San Pietro e Montignoso.", pessoa: "chiara-pioli", fonte: "S246" },
   { lugar: "Pisa · Toscana", titulo: "O nascimento de Domenico Recidivi", texto: "O óbito indica Pisa, seu hospital e pais desconhecidos. Buscar nos registros de nascimento e batismo de 1859–1860 e nos fundos hospitalares. O casamento com Rosa Pioli também pode ter um comprovante de nascimento entre os anexos.", pessoa: "domenico", fonte: "S250" },
-  { lugar: "Candeglia · Pistoia", titulo: "Os pais de Benedetto Cerchi e Stella", texto: "Buscar o casamento de Benedetto e Stella no livro de San Pietro in Candeglia, a partir de 1748 e até por volta de 1794, quando Pietro teria nascido. A mesma série pode revelar os pais de Bartolomeo Trinci e Celeste Bucciantini.", pessoa: "benedetto-cerchi", fonte: "S209" },
+  { lugar: "Candeglia · Pistoia", titulo: "Os pais de Benedetto Cerchi e Stella", texto: "Buscar o casamento em San Pietro in Candeglia, começando pelos anos anteriores ao nascimento estimado de Pietro, por volta de 1794. O batismo de Pietro pode confirmar a paróquia e a grafia do sobrenome de Stella.", pessoa: "benedetto-cerchi", fonte: "S209" },
+  { lugar: "Candeglia · Pistoia", titulo: "Os pais de Bartolomeo Trinci e Celeste Bucciantini", texto: "Buscar o casamento em San Pietro in Candeglia. O batismo de Sara, estimado entre 1796 e 1801, pode indicar onde o casal morava e orientar a busca em outras paróquias de Pistoia.", pessoa: "bartolomeo", fonte: "S209" },
+  { lugar: "Toscana", titulo: "Óbitos dos quatro pais nomeados em 1822", texto: "Consultar os índices toscanos por sobrenome e período. Uma entrada pode levar a um ato com idade, filiação ou paróquia. A leitura de Porta San Marco de 1821 a 1823 não identificou com segurança nenhum dos quatro.", pessoa: "benedetto-cerchi", fonte: "S253" },
   { lugar: "San Salvatore a Vaiano", titulo: "As famílias Ciardi e Falcini no século XVIII", texto: "O inventário localiza o levantamento dos domicílios de 1772 a 1794. Procurar Pietro Ciardi e Teresa Falcini nos domicílios dos pais para localizar possíveis avós e identificar as paróquias de origem.", pessoa: "ferdinando", fonte: "S237" },
   { lugar: "Santi Vito e Modesto a Sofignano", titulo: "O casamento de Pietro Ciardi e Teresa Falcini", texto: "O catálogo identifica o livro de 1781 a 1807. Procurar o casal na década de 1790 e cruzar os dados dos pais com os domicílios de Vaiano e os óbitos de Sofignano.", pessoa: "teresa-falcini", fonte: "S238" },
   { lugar: "Borgo a Mozzano · Usella", titulo: "O óbito de Pietro Cerchi", texto: "Os proclamas de Assunta associam o domicílio de seus pais a Borgo a Mozzano. A busca segue nas duplicatas paroquiais de Lucca, no índice civil local de 1866 e nos anos de Cantagallo que ainda faltam.", pessoa: "pietro-cerchi", fonte: "S59" },
@@ -334,6 +336,19 @@ const linhasDePesquisa = [
 ];
 
 const notasDeFonte = {
+  S253: {
+    texto: "Os repertórios cobrem o antigo Grão-Ducado da Toscana. Para 1818–1827, começar pelas cotas 11620 para Benedetto Cerchi, 11656 para Stella Tonini, 11655 para Bartolomeo Trinci e 11617 para Celeste Bucciantini. Se a leitura Ucciantini se confirmar em outra fonte, consultar também a cota 11658.",
+    registros: ["S199", "S209", "S254"],
+  },
+  S254: {
+    texto: "Foram revisadas as colunas de nomes nas páginas preenchidas. A tinta está fraca em alguns trechos. A busca cobre somente Porta San Marco nesses três anos.",
+    registros: ["S199", "S253"],
+    volumes: [
+      ["Óbitos de 1821 · registro 37", "https://antenati.cultura.gov.it/ark:/12657/an_ua36216795"],
+      ["Óbitos de 1822 · registro 47", "https://antenati.cultura.gov.it/ark:/12657/an_ua36217045"],
+      ["Óbitos de 1823 · registro 57", "https://antenati.cultura.gov.it/ark:/12657/an_ua36217297"],
+    ],
+  },
   S42: {
     texto: "A entrada de Rosa está na imagem 66, na seção P. A imagem 38 contém o ato nº 78, que fornece os nomes dos pais e a data de nascimento.",
     registros: ["S243", "S244"],
